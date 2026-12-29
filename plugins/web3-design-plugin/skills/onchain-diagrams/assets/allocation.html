@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where 120 units went · Demo only</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f1e8;color:#172e29;font:1rem/1.5 system-ui,sans-serif}
+main{max-width:55rem;margin:auto;padding:clamp(1rem,6vw,4.5rem)}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;border-top:4px solid;padding-top:.8rem;gap:.5rem}
+h1{font:normal clamp(2.25rem,6vw,4.25rem)/1.04 Georgia,serif;letter-spacing:-.035em;margin:2.5rem 0 1rem;text-wrap:balance}
+figure{margin:2.3rem 0}
+svg{display:block;width:100%;height:auto;margin-bottom:1rem}
+figcaption,footer{font-size:.96rem;color:#40534d}
+table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
+th,td{padding:.72rem 0;border-bottom:1px solid #afbab1}
+tbody th{font-weight:500}
+tr>:last-child{text-align:right}
+tfoot th,tfoot td{font-weight:700;border-bottom:2px solid}
+footer{margin-top:2rem}
+</style>
+</head>
+<body>
+<main>
+<header><strong>DEMO ONLY</strong><span>Fictional ledger / Round 07</span></header>
+<h1>Where 120 units went</h1>
+<p>Recipients received <strong>88 units</strong>. A transfer of 90 included 2 units withheld along the way.</p>
+<figure>
+<svg viewBox="0 0 600 132" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Allocation before and after withholding</title>
+<desc id="chart-desc">Both bars show 120 units. In the second bar, 90 transferred units split into 88 received and 2 withheld. The final allocation follows in the table.</desc>
+<rect width="450" height="46" fill="#275e52"/>
+<rect x="450" width="25" height="46" fill="#53637d"/>
+<rect x="475" width="125" height="46" fill="#bfcabf"/>
+<path d="M0 46V86 M450 46V86 M475 46V86 M600 46V86" stroke="#445f55" stroke-dasharray="3 4" fill="none"/>
+<rect y="86" width="440" height="46" fill="#275e52"/>
+<rect x="440" y="86" width="10" height="46" fill="#ae450f"/>
+<rect x="450" y="86" width="25" height="46" fill="#53637d"/>
+<rect x="475" y="86" width="125" height="46" fill="#bfcabf"/>
+<g fill="white" font-family="system-ui,sans-serif" font-size="27" font-weight="600">
+<text x="12" y="33">90 sent</text><text x="12" y="119">88 received</text>
+</g>
+</svg>
+<figcaption>Both bars represent the same 120 units. The second separates the withheld amount. Each bar ends with 5 for operations and 25 carried forward.</figcaption>
+</figure>
+<table aria-label="Final allocation of fictional units">
+<thead><tr><th scope="col">Destination</th><th scope="col">Units</th></tr></thead>
+<tbody>
+<tr><th scope="row">Recipients</th><td>88</td></tr>
+<tr><th scope="row">Withheld</th><td>2</td></tr>
+<tr><th scope="row">Operations</th><td>5</td></tr>
+<tr><th scope="row">Next round</th><td>25</td></tr>
+</tbody>
+<tfoot><tr><th scope="row">Total</th><td>120</td></tr></tfoot>
+</table>
+<footer>Illustration only. The opening 20 units plus 100 in new funds make up the available balance. No funds moved.</footer>
+</main>
+</body>
+</html>

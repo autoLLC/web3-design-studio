@@ -1,0 +1,23 @@
+# Data-first recipes
+
+## A price that can stop moving
+
+A selector identifies network, market address, base and quote asset and time interval. Use a stable serialized tuple for the subscription key. Carry a generation counter so an old response cannot overwrite a new selection. Retain trades by source ID, sort by event time with a stable tie-breaker, then derive open, high, low, close and volume per nonempty bucket. Never manufacture a trade to close a gap. Quote the time basis next to the interval. Show the source and last accepted time even when the feed fails.
+
+On a 375 px screen reserve a fixed line for price and movement. Put the interval switch below the title, the chart between its time and price axes and a compact table below. A tap or arrow key moves inspection to one sample. Escape returns to latest. Announce a single selected value on intentional input. Reserve animated movement for the price only while the user is watching. Hide the live indicator when suspended, stale or delayed.
+
+Check by swapping assets while a delayed first response is still in flight. Stop the source, advance past the configured freshness boundary, reconnect with repeated and out-of-order trades. Confirm no changed asset label above old points, stale indicator remains visible and volume is unchanged by duplicates.
+
+## One total that opens its evidence
+
+Return an object like `{kind:"ready", raw:"1500000", decimals:6, unit:"INK", accepted:["a:1","a:2"], observedAt:"…"}` only after eligibility checks. This example is fictional. Use `{kind:"unavailable",reason:"timeout"}` separately. Format raw units with integer division and zero-padded remainders. Sum before rounding. For very large values use stable tabular text and a selectable exact amount rather than a rolling component. Preserve minus signs and the decimal separator. An amount can round below display precision. Show the actual value on demand.
+
+Put a real button labeled “Inspect 2 transfers” next to the figure. The sheet title retains the round, unit and status. For every record include the count decision and an accessible exact-source action. Preserve filter, sort, scroll, focus and item identity on return. Verify that one duplicate does not inflate the total and two distinct instructions in one transaction survive. A failed read keeps the last verified time or shows unavailable. Never display zero solely because a request failed.
+
+## Review a quote
+
+Use text plus the appropriate numeric keyboard. Keep the raw string while editing, reject excess fractional digits explicitly, and make max account for spendable funds and fees. The read-only preview names the outgoing asset, expected and minimum output, recipient, network, slippage limit, expiry, quote source, permissions and costs. A refresh that changes terms requires review. Refusal preserves input. An ambiguous submission needs reconciliation before another attempt. Do not sign in visual tests.
+
+## Source and styling
+
+Local guide snapshot 0.21.0 and 13 registry snapshots are independent references. Inspect the target's actual peer requirements before choosing a source. With a copy, follow its imports and CSS variables, including the alias used by Timeline for Slider. With a package, prefer the public component import documented in its guide. In a React Server Component import named parts where the library exposes a client boundary. Place event handlers and subscriptions inside the smallest client component. Define meaning for neutral, primary, information, success, caution and destructive colors, then check light and dark themes. Keep accessible labels and formatted text separate from chart coordinates.

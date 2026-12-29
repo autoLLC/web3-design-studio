@@ -1,0 +1,15 @@
+{
+  "label":"DEMO ONLY",
+  "events":[
+    {"action":"load","source":"batch-a","request":"one","state":"pending","displayRaw":null},
+    {"action":"load","source":"batch-b","request":"two","state":"pending","displayRaw":null},
+    {"action":"receive","request":"one","source":"batch-b","state":"pending","displayRaw":null,"payload":{"source":"batch-a","raw":"3900000"}},
+    {"action":"receive","request":"two","source":"batch-b","state":"ready","displayRaw":"0","payload":{"source":"batch-b","raw":"0"}},
+    {"action":"load","source":"batch-b","request":"three","state":"refreshing","displayRaw":"0"},
+    {"action":"error","request":"three","source":"batch-b","state":"stale","displayRaw":"0"},
+    {"action":"load","source":"batch-c","request":"four","state":"pending","displayRaw":null},
+    {"action":"error","request":"four","source":"batch-c","state":"unavailable","displayRaw":null},
+    {"action":"load","source":"batch-c","request":"five","state":"pending","displayRaw":null},
+    {"action":"receive","request":"five","source":"batch-c","state":"ready","displayRaw":"10000000000000001","payload":{"source":"batch-c","raw":"10000000000000001"}}
+  ]
+}

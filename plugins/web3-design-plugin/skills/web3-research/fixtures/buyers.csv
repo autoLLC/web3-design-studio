@@ -1,0 +1,12 @@
+network,mint,transaction,path,address,elapsed_ms,side,status,relationship,amount_raw
+demo,mint-one,trade-a,1.0,addr-1,5999,buy,finalized,outside,10
+demo,mint-one,trade-a,1.0,addr-1,5999,buy,finalized,outside,10
+demo,mint-one,trade-b,0,addr-2,6000,buy,finalized,outside,20
+demo,mint-one,trade-c,1,addr-3,30000,buy,finalized,outside,20
+demo,mint-one,trade-d,1,addr-4,300000,buy,finalized,outside,30
+demo,mint-one,trade-e,1,addr-1,300001,buy,finalized,outside,25
+demo,mint-one,trade-f,0,addr-5,15000,buy,failed,outside,10
+demo,mint-one,trade-g,1,addr-6,40000,buy,finalized,linked,35
+demo,mint-one,trade-h,2,addr-7,90000,buy,finalized,unknown,70
+demo,mint-one,trade-i,1,addr-8,45000,sell,finalized,outside,15
+demo,mint-one,trade-j,2,addr-9,600000,buy,finalized,outside,5

@@ -1,0 +1,3 @@
+# Local diagnostics
+
+Use a read-only pass from this skill's root. Check that HANDBOOK.md, references/style-guide.md, assets/index.html, the selected type guide, and its example exist. Run python -B scripts/self_check.py --offline assets/example-process.html and python -B scripts/verify_geometry.py assets/example-process.html. Check the exit codes and report individual findings. Inspect browser accessibility and layout independently. SVG export uses Python. PNG and PDF also need Playwright with a compatible browser. Do not install dependencies or write to the package. Optional upstream project-only tools in historical notes are not prerequisites.

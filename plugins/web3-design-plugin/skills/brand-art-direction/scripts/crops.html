@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src blob:">
+<title>Mark and header inspector</title>
+<style>
+*{box-sizing:border-box}body{max-width:760px;margin:auto;padding:clamp(12px,4vw,42px);color:#131c22;background:#f7f5f0;font:16px/1.5 system-ui}
+h1{line-height:1.1;letter-spacing:-.04em}label{display:block;margin:12px 0}input{max-width:100%;display:block}canvas{display:block;border:1px solid #929292;margin:10px 0}#sheet{overflow:auto}#preview{width:100%}fieldset{display:flex;gap:14px;flex-wrap:wrap;border:1px solid #999}fieldset label{margin:0}output{font-variant-numeric:tabular-nums}
+</style>
+<main>
+<h1>Read it at a glance</h1>
+<p>Choose local PNG, JPEG or WebP exports. Files stay in this tab. Inspect at 100% browser zoom. A rectangular mark gets a center crop.</p>
+<label>Mark <input type="file" id="icon" accept="image/png,image/jpeg,image/webp"></label>
+<p role="status" id="status">Choose a mark to see the size test.</p>
+<div id="sheet" tabindex="0" aria-label="Scrollable mark comparisons"></div>
+<h2>Profile overlap</h2>
+<label>Header <input type="file" id="banner" accept="image/png,image/jpeg,image/webp"></label>
+<fieldset><legend>Circle center and diameter as percentages of the header</legend>
+<label>Left <output id="lx"></output><input id="x" type="range" min="0" max="100" value="15"></label>
+<label>Top <output id="ly"></output><input id="y" type="range" min="0" max="100" value="94"></label>
+<label>Diameter by width <output id="ld"></output><input id="d" type="range" min="4" max="50" value="22"></label></fieldset>
+<p id="format" role="status">Choose a wide header to check the overlap. The preview keeps its original aspect ratio.</p>
+<canvas hidden id="preview" aria-label="Header with profile overlap"></canvas>
+</main>
+<script>
+const $=id=>document.getElementById(id), bitmaps={}, versions={};
+function stamp(c,img,x,y,w,mask) {
+ const r=Math.min(img.width,img.height);
+ c.save();
+ if(mask){c.beginPath();c.arc(x+w/2,y+w/2,w/2,0,Math.PI*2);c.clip()}
+ c.imageSmoothingQuality='high';
+ c.drawImage(img,(img.width-r)/2,(img.height-r)/2,r,r,x,y,w,w);c.restore();
+}
+function marks(img){
+ const cv=document.createElement('canvas'), c=cv.getContext('2d');
+ cv.width=356;cv.height=406;cv.setAttribute('aria-label','Mark at 16, 24, 32, 40 and 48 pixels');
+ for(let i=0;i<2;i++){
+   const base=i*203;
+   c.fillStyle=i?'#111a21':'white';c.fillRect(0,base,356,203);c.fillStyle=i?'white':'#131c22';c.font='12px system-ui';
+   ['Square','Circle','Badge'].forEach((s,j)=>c.fillText(s,8,base+60+j*56));
+   [16,24,32,40,48].forEach((w,k)=>{
+    const cx=92+k*58;c.fillText(String(w),cx-7,base+18);
+    for(let j=0;j<3;j++){
+      const cy=base+56+j*56;stamp(c,img,cx-w/2,cy-w/2,w,j>0);
+      if(j===2){c.save();c.fillStyle='#e44c26';c.beginPath();c.arc(cx+w*.34,cy+w*.34,w*.18,0,Math.PI*2);c.fill();c.restore()}
+    }
+   })
+ }
+ $('sheet').replaceChildren(cv);
+}
+function preview(){
+ for(const id of ['x','y','d'])$('l'+id).value=$(id).value+'%';
+ const img=bitmaps.banner, cv=$('preview');cv.style.display=img?'block':'none';if(!img)return;
+ const w=1200,h=Math.round(w*img.height/img.width), d=w*$('d').value/100;
+ const x=w*$('x').value/100,y=h*$('y').value/100;
+ cv.width=w;cv.height=Math.ceil(h+d/2+8);const c=cv.getContext('2d');
+ c.fillStyle='#151515';c.fillRect(0,0,w,cv.height);c.drawImage(img,0,0,w,h);
+ c.fillStyle='white';c.beginPath();c.arc(x,y,d/2+5,0,Math.PI*2);c.fill();
+ if(bitmaps.icon)stamp(c,bitmaps.icon,x-d/2,y-d/2,d,true)
+}
+for(const key of ['icon','banner']) $(key).onchange=async function(){
+ const file=this.files[0], token=versions[key]=Symbol(), note=$(key==='icon'?'status':'format');
+ bitmaps[key]?.close();delete bitmaps[key];if(key==='icon')$('sheet').replaceChildren();preview();
+ try{
+  if(!file||file.size>12000000||!/^image\/(png|jpeg|webp)$/.test(file.type))throw Error('Choose a PNG, WebP or JPEG under 12 MB.');
+  const img=await createImageBitmap(file);
+  if(versions[key]!==token){img.close();return}
+  if(img.width*img.height>26000000||key==='banner'&&img.width<img.height){img.close();throw Error('Use up to 26 megapixels and a landscape header.')}
+  bitmaps[key]=img;
+  note.textContent=img.width+' × '+img.height+' px'+(key==='icon'&&img.width!==img.height?' · Center crop in use.':'');
+  if(key==='icon') marks(img);preview();
+ }catch(e){if(versions[key]===token)note.textContent=e.message||'Could not load image.'}
+};
+for(const key of ['x','y','d'])$(key).oninput=preview;preview();
+</script>
+</html>

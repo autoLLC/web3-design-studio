@@ -1,0 +1,33 @@
+{
+  "name": "web3-design-plugin",
+  "version": "2.0.0",
+  "description": "Design and build Web3 sites, wallets, dashboards, identity systems, motion and launch media. Check interaction quality and verify on-chain claims.",
+  "author": {
+    "name": "Web3 Design Studio"
+  },
+  "keywords": [
+    "web3",
+    "design",
+    "solana",
+    "wallet",
+    "motion",
+    "accessibility",
+    "diagrams",
+    "panelui",
+    "ux"
+  ],
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Web3 Design Studio",
+    "developerName": "Web3 Design Studio",
+    "category": "Developer Tools",
+    "shortDescription": "Design and build Web3 products",
+    "longDescription": "From a rough sketch or a reference, develop a distinctive identity, build an accessible site or dapp, and trace its financial claims to evidence. Twenty coordinated skills cover creative direction, responsive implementation, React components, Solana transaction UX, diagrams, motion, launch copy and product films. Includes offline examples and optional local checks. Ask for a critique, a focused fix, a full build or a prompt rewrite. Actual rendering, live data and independent review depend on host capabilities. The package provides no wallet access or publishing service.",
+    "defaultPrompt": "Apply the Web3 design director to my project.",
+    "capabilities": [],
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/composer.png",
+    "brandColor": "#2146D5",
+    "brandColorDark": "#9EB5FC"
+  }
+}

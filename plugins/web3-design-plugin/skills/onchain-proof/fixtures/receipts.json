@@ -1,0 +1,143 @@
+{
+  "label": "DEMO ONLY",
+  "target": {
+    "network": "training",
+    "asset": "INK-A",
+    "program": "transfer-demo",
+    "beneficiary": "desk-B",
+    "round": "07",
+    "decimals": 6
+  },
+  "events": [
+    {
+      "network": "training",
+      "asset": "INK-A",
+      "program": "transfer-demo",
+      "beneficiary": "desk-B",
+      "round": "07",
+      "decimals": 6,
+      "tx": "example-01",
+      "path": "2.0",
+      "status": "finalized",
+      "error": null,
+      "raw": "1250000"
+    },
+    {
+      "network": "training",
+      "asset": "INK-A",
+      "program": "transfer-demo",
+      "beneficiary": "desk-B",
+      "round": "07",
+      "decimals": 6,
+      "tx": "example-01",
+      "path": "2.0",
+      "status": "finalized",
+      "error": null,
+      "raw": "1250000"
+    },
+    {
+      "network": "training",
+      "asset": "INK-A",
+      "program": "transfer-demo",
+      "beneficiary": "desk-B",
+      "round": "07",
+      "decimals": 6,
+      "tx": "example-01",
+      "path": "2.1",
+      "status": "finalized",
+      "error": null,
+      "raw": "250000"
+    },
+    {
+      "network": "training",
+      "asset": "INK-A",
+      "program": "transfer-demo",
+      "beneficiary": "desk-B",
+      "round": "07",
+      "decimals": 6,
+      "tx": "example-02",
+      "path": "2.0",
+      "status": "finalized",
+      "error": "reverted",
+      "raw": "1250000"
+    },
+    {
+      "network": "training",
+      "asset": "INK-B",
+      "program": "transfer-demo",
+      "beneficiary": "desk-B",
+      "round": "07",
+      "decimals": 6,
+      "tx": "example-03",
+      "path": "2.0",
+      "status": "finalized",
+      "error": null,
+      "raw": "1250000"
+    },
+    {
+      "network": "other",
+      "asset": "INK-A",
+      "program": "transfer-demo",
+      "beneficiary": "desk-B",
+      "round": "07",
+      "decimals": 6,
+      "tx": "example-04",
+      "path": "2.0",
+      "status": "finalized",
+      "error": null,
+      "raw": "1250000"
+    },
+    {
+      "network": "training",
+      "asset": "INK-A",
+      "program": "transfer-demo",
+      "beneficiary": "desk-Z",
+      "round": "07",
+      "decimals": 6,
+      "tx": "example-05",
+      "path": "2.0",
+      "status": "finalized",
+      "error": null,
+      "raw": "1250000"
+    },
+    {
+      "network": "training",
+      "asset": "INK-A",
+      "program": "transfer-demo",
+      "beneficiary": "desk-B",
+      "round": "06",
+      "decimals": 6,
+      "tx": "example-06",
+      "path": "2.0",
+      "status": "finalized",
+      "error": null,
+      "raw": "1250000"
+    },
+    {
+      "network": "training",
+      "asset": "INK-A",
+      "program": "different",
+      "beneficiary": "desk-B",
+      "round": "07",
+      "decimals": 6,
+      "tx": "example-07",
+      "path": "2.0",
+      "status": "finalized",
+      "error": null,
+      "raw": "1250000"
+    },
+    {
+      "network": "training",
+      "asset": "INK-A",
+      "program": "transfer-demo",
+      "beneficiary": "desk-B",
+      "round": "07",
+      "decimals": 6,
+      "tx": "example-08",
+      "path": "2.0",
+      "status": "confirmed",
+      "error": null,
+      "raw": "1250000"
+    }
+  ]
+}

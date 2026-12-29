@@ -1,0 +1,13 @@
+{
+  "status": "demo",
+  "mint": null,
+  "main": "Open the total. See exactly which rows count. Try the offline demo.",
+  "alt": "A demo receipt opens to reveal two eligible entries and a duplicate marked excluded.",
+  "reply": null,
+  "rightsReviewed": true,
+  "proofReviewed": true,
+  "mediaMatchesState": true,
+  "claims": [
+    {"claim":"Rows can be inspected", "evidence":"local prototype, batch view", "verified":true}
+  ]
+}

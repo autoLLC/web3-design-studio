@@ -1,0 +1,19 @@
+{
+  "name": "web3-design-plugin",
+  "version": "2.0.0",
+  "description": "Design and build Web3 sites, wallets, dashboards, identity systems, motion and launch media. Check interaction quality and verify on-chain claims.",
+  "author": {
+    "name": "Web3 Design Studio"
+  },
+  "keywords": [
+    "web3",
+    "design",
+    "solana",
+    "wallet",
+    "motion",
+    "accessibility",
+    "diagrams",
+    "panelui",
+    "ux"
+  ]
+}

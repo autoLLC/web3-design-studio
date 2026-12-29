@@ -1,0 +1,20 @@
+{
+  "name": "web3-design-studio",
+  "interface": {
+    "displayName": "Web3 Design Studio"
+  },
+  "plugins": [
+    {
+      "name": "web3-design-plugin",
+      "source": {
+        "source": "local",
+        "path": "./plugins/web3-design-plugin"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

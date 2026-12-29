@@ -1,0 +1,213 @@
+[
+  {
+    "name": "bar-picker",
+    "source": "https://panelui.dev/r/web/bar-picker.json",
+    "files": [
+      "components/panelui/bar-picker.tsx"
+    ],
+    "dependencies": [
+      "@base-ui/react",
+      "tailwind-variants"
+    ],
+    "registry": [],
+    "sha256": {
+      "components/panelui/bar-picker.tsx": "cca5130a017609ac694a24acf9238990b9b567bbe1d2e68c5c4562fd4190e1ba"
+    }
+  },
+  {
+    "name": "candlestick-chart",
+    "source": "https://panelui.dev/r/web/candlestick-chart.json",
+    "files": [
+      "components/panelui/candlestick-chart/index.tsx",
+      "components/panelui/candlestick-chart/candles.ts"
+    ],
+    "dependencies": [
+      "@base-ui/react",
+      "@tanstack/charts",
+      "tailwind-variants"
+    ],
+    "registry": [],
+    "sha256": {
+      "components/panelui/candlestick-chart/index.tsx": "64dd16859e2f848a92e6df0d26558b9f1589618779496fbbb2d3122dbe4c65ee",
+      "components/panelui/candlestick-chart/candles.ts": "4c3136bb3cd348558e2981d595375e4acee4d848f822be440b171a614e512a0a"
+    }
+  },
+  {
+    "name": "flow",
+    "source": "https://panelui.dev/r/web/flow.json",
+    "files": [
+      "components/panelui/flow/index.tsx",
+      "components/panelui/flow/flow-paths.ts"
+    ],
+    "dependencies": [
+      "@base-ui/react",
+      "tailwind-variants"
+    ],
+    "registry": [],
+    "sha256": {
+      "components/panelui/flow/index.tsx": "d048db1bcc148f704a2b2bfa21ad32a057714262a356226451a9a438c9d15f18",
+      "components/panelui/flow/flow-paths.ts": "276036790197c708ef035a012b0ca090b7a1e648bff8a67210559be042848fb7"
+    }
+  },
+  {
+    "name": "kpi",
+    "source": "https://panelui.dev/r/web/kpi.json",
+    "files": [
+      "components/panelui/kpi.tsx"
+    ],
+    "dependencies": [
+      "@base-ui/react",
+      "tailwind-variants"
+    ],
+    "registry": [],
+    "sha256": {
+      "components/panelui/kpi.tsx": "1a2fdafaafdcb9100a1dbbad01dcbd80674006c762e6bc306447db98f1f33b78"
+    }
+  },
+  {
+    "name": "live-line-chart",
+    "source": "https://panelui.dev/r/web/live-line-chart.json",
+    "files": [
+      "components/panelui/live-line-chart/index.tsx",
+      "components/panelui/live-line-chart/live-line-accessibility.ts",
+      "components/panelui/live-line-chart/live-line-lifecycle.ts"
+    ],
+    "dependencies": [
+      "@base-ui/react",
+      "@tanstack/charts",
+      "d3-shape",
+      "tailwind-variants"
+    ],
+    "registry": [],
+    "sha256": {
+      "components/panelui/live-line-chart/index.tsx": "8bc8872f74ec8c62bdb5e0a8892e2d0af46e5de20004a26d7b89dec53f0485ff",
+      "components/panelui/live-line-chart/live-line-accessibility.ts": "f46938d06b866561eebf8815df11acccb5930d0e92fdc528e07954aa6f99fc57",
+      "components/panelui/live-line-chart/live-line-lifecycle.ts": "0a46e366c0bc87f8337e0eee0828192c302c6180cb5166a1110d0a27e86f0913"
+    }
+  },
+  {
+    "name": "range-meter",
+    "source": "https://panelui.dev/r/web/range-meter.json",
+    "files": [
+      "components/panelui/range-meter.tsx"
+    ],
+    "dependencies": [
+      "@base-ui/react",
+      "tailwind-variants"
+    ],
+    "registry": [],
+    "sha256": {
+      "components/panelui/range-meter.tsx": "22cc7621d77cd3bd455a0442562c84fb07b2a339829e1808e76066e0216c690d"
+    }
+  },
+  {
+    "name": "rolling-number",
+    "source": "https://panelui.dev/r/web/rolling-number.json",
+    "files": [
+      "components/panelui/rolling-number.tsx"
+    ],
+    "dependencies": [
+      "@base-ui/react",
+      "tailwind-variants"
+    ],
+    "registry": [],
+    "sha256": {
+      "components/panelui/rolling-number.tsx": "8c6ee7c3d76b44071b9a49a6592f4a28cadfa0860feb18491041534386eba2e6"
+    }
+  },
+  {
+    "name": "sankey-chart",
+    "source": "https://panelui.dev/r/web/sankey-chart.json",
+    "files": [
+      "components/panelui/sankey-chart/index.tsx",
+      "components/panelui/sankey-chart/sankey-layout.ts"
+    ],
+    "dependencies": [
+      "@base-ui/react",
+      "@tanstack/charts",
+      "tailwind-variants"
+    ],
+    "registry": [],
+    "sha256": {
+      "components/panelui/sankey-chart/index.tsx": "f7f6dc91e0baf1f83b73545ccd8ddb8f24e2ad59f697dcc658c63115b16f354e",
+      "components/panelui/sankey-chart/sankey-layout.ts": "d3c0340d5fbcbc7fec00789b1d59d6770a64fc415e5674afe5ff2b750f840db1"
+    }
+  },
+  {
+    "name": "share",
+    "source": "https://panelui.dev/r/web/share.json",
+    "files": [
+      "components/panelui/share.tsx"
+    ],
+    "dependencies": [
+      "@base-ui/react",
+      "tailwind-variants"
+    ],
+    "registry": [],
+    "sha256": {
+      "components/panelui/share.tsx": "0c8da2dddf0c316d1946300026bf074933d99d8b898aa579f6083acf25ec9833"
+    }
+  },
+  {
+    "name": "slider",
+    "source": "https://panelui.dev/r/web/slider.json",
+    "files": [
+      "components/panelui/slider.tsx"
+    ],
+    "dependencies": [
+      "@base-ui/react",
+      "tailwind-variants"
+    ],
+    "registry": [],
+    "sha256": {
+      "components/panelui/slider.tsx": "a13ceab1e21cfccc520b68ad10b45010c690553eee5577e5f31134bda5b0f576"
+    }
+  },
+  {
+    "name": "soundwave",
+    "source": "https://panelui.dev/r/web/soundwave.json",
+    "files": [
+      "components/panelui/soundwave.tsx"
+    ],
+    "dependencies": [
+      "@base-ui/react",
+      "tailwind-variants"
+    ],
+    "registry": [],
+    "sha256": {
+      "components/panelui/soundwave.tsx": "d9f8735e63edea4f7f570d8d01b7a6ebb398e2176aff7e83dd69441f1864feef"
+    }
+  },
+  {
+    "name": "timeline",
+    "source": "https://panelui.dev/r/web/timeline.json",
+    "files": [
+      "components/panelui/timeline.tsx"
+    ],
+    "dependencies": [
+      "@base-ui/react",
+      "tailwind-variants"
+    ],
+    "registry": [
+      "https://panelui.dev/r/web/slider.json"
+    ],
+    "sha256": {
+      "components/panelui/timeline.tsx": "fcbdae0b425f9c1b1908aaabfd039ddb6b9a563f1a6e08b367456daaeadd745e"
+    }
+  },
+  {
+    "name": "xy-pad",
+    "source": "https://panelui.dev/r/web/xy-pad.json",
+    "files": [
+      "components/panelui/xy-pad.tsx"
+    ],
+    "dependencies": [
+      "@base-ui/react",
+      "tailwind-variants"
+    ],
+    "registry": [],
+    "sha256": {
+      "components/panelui/xy-pad.tsx": "81494c53c5d6f3658d653e7b2f74449e8316a4e8530633771590bf3aaf3c0984"
+    }
+  }
+]
