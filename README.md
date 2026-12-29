@@ -1,62 +1,46 @@
-# Web3 Design Studio
+[![Web3 Design Studio for ChatGPT, Codex and Claude](.github/studio.png)](https://web3-design-studio.vercel.app/)
 
-**20 skills for designing, building and checking Web3 products.** Start with a rough idea, a screenshot or a working app. The design director picks the relevant skills for the job, from a token mark at 16 pixels to a wallet flow that survives a failed request.
+**Web3 Design Studio is a free plugin that teaches your AI how to design and test crypto apps.** Give it a screenshot to review, an idea to sketch out or a project to edit. It picks the relevant skills from a set of 20, so you can describe the job in your own words.
 
-[Download version 2.0.0](https://web3-design-studio.vercel.app/) · [Try the receipt demo](https://web3-design-studio.vercel.app/demo.html) · [Explore the skills](plugins/web3-design-plugin/skills/)
+### [Choose your app and install →](https://web3-design-studio.vercel.app/)
 
-## Install
+Pick ChatGPT, Codex, Claude or Claude Code. You’ll see just the steps for that app. There’s no need to download this repository.
 
-Choose one edition per app. The ZIPs include the skills and reference files. No wallet or API key is required.
+## What does the plugin change?
 
-### ChatGPT
+A rewards page says “Paid.” Your users want to know which transfers make up that total. Give the agent this request.
 
-1. [Download the OpenAI ZIP](https://web3-design-studio.vercel.app/Web3-Design-Studio-2.0.0-OpenAI.zip) and leave it compressed.
-2. Open **Plugins → Add ZIP file** in ChatGPT on the web and select the file.
-3. Open Web3 Design Studio and try the prompt below.
+> Design a rewards page for a phone. When I tap the total, show which transfers counted. What should I see if two records disagree?
 
-ZIP import depends on account and workspace permissions. An imported copy needs a fresh upload for updates. [ChatGPT plugin help](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
+With a screenshot, the agent can explain what to change and sketch the interaction. With access to your code and a test browser, it can build the screen, try the failure cases and report what it actually tested.
 
-### Codex
+[![Example rewards page with two included transfers totaling 1.50 INK and eight excluded records](.github/receipt.png)](https://web3-design-studio.vercel.app/demo.html)
 
-Run these commands in your terminal, one at a time.
+[**Try the interactive example**](https://web3-design-studio.vercel.app/demo.html) · Choose **Conflicting records**. The page stops showing a total until the conflict is resolved. The records are fictional. No wallet is involved.
 
-```sh
-codex plugin marketplace add autoLLC/web3-design-studio
-codex plugin add web3-design-plugin@web3-design-studio
-```
+<details>
+<summary><strong>What else can I ask it to do?</strong></summary>
 
-Start a fresh Codex session in the project you want to work on.
+- **Design a brand.** “Give me two symbols for a token bridge. Show which one I can still recognize as a small wallet icon.”
+- **Improve a wallet screen.** “Review this swap before I sign. Can I see the minimum I’ll receive, the fee and when the price expires?”
+- **Build a chart.** “Show the exact value under my finger. If the feed goes offline, tell me when it last updated.” [Try the chart](https://web3-design-studio.vercel.app/chart.html)
+- **Plan a launch video.** “Plan a ten-second demo that shows the product working with the sound off.”
 
-### Claude Code
+[Explore all 20 skills and copy a starter prompt](https://web3-design-studio.vercel.app/#skills)
 
-```sh
-claude plugin install web3-design-plugin --marketplace autoLLC/web3-design-studio
-```
+</details>
 
-Start a new session and ask for Web3 Design Studio, or invoke `/web3-design-plugin:web3-design-director`. For a single session, [download the Claude Code ZIP](https://web3-design-studio.vercel.app/Web3-Design-Studio-2.0.0-Claude-Code.zip), extract it and run `claude --plugin-dir ./web3-design-plugin` from the folder containing the extracted plugin.
+<details>
+<summary><strong>What are the folders above?</strong></summary>
 
-### Claude chat
+- [`plugins/web3-design-plugin`](plugins/web3-design-plugin/) contains the actual plugin. Each skill has a written guide and may include examples or small programs you can run.
+- [`.agents/plugins`](.agents/plugins/) tells Codex where to find the plugin. [`.claude-plugin`](.claude-plugin/) does the same for Claude Code. Both point to the same files.
+- [`.github`](.github/) holds the pictures and setup guide for this page. `.gitattributes` keeps file contents consistent across operating systems.
 
-[Download the Claude chat ZIP](https://web3-design-studio.vercel.app/Web3-Design-Studio-2.0.0-Claude-Chat.zip). In Claude's **Skills** settings, upload the ZIP as a custom skill and enable it. This edition packages all 20 workflows inside one skill. [Claude custom skills help](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills)
+[Installation instructions for each app](.github/INSTALL.md) · [Read the plugin guide](plugins/web3-design-plugin/README.md)
 
-## Try it
+</details>
 
-> Use Web3 Design Studio to design a mobile rewards page. Make the total open into the transfers that count. Show me how it handles duplicates, an empty round and a failed data source. Use fictional records, label the demo clearly and keep it local.
+---
 
-For a read-only critique, attach a screenshot and ask which single change would make the next action clearer. Browser previews, live data and code execution depend on the tools available in your app.
-
-## Inside the studio
-
-| Job | Skills |
-| --- | --- |
-| Shape the brief | `web3-design-director`, `studio-brief`, `web3-research`, `reference-mapping` |
-| Design the experience | `brand-art-direction`, `creative-sections`, `web3-product-ux`, `motion-direction` |
-| Build the product | `component-curation`, `panelui-web`, `web3-site-build`, `solana-engineering` |
-| Explain and verify | `onchain-proof`, `onchain-diagrams`, `diagram-design` |
-| Refine and release | `anti-ai-design`, `design-finish-gate`, `product-film`, `launch-studio`, `studio-evaluation` |
-
-Browse the [93 PanelUI guides](plugins/web3-design-plugin/skills/panelui-web/references/components.md), [13 component implementations](plugins/web3-design-plugin/skills/panelui-web/assets/components/panelui/) and [diagram examples](plugins/web3-design-plugin/skills/diagram-design/assets/). Sample records are fictional. Verify financial claims against the relevant network and actual accounts before release.
-
-## License
-
-Free to install, use and adapt privately for personal and client projects, including commercial work. Redistribution of the original plugin or modified plugin collections requires separate permission. Third-party material keeps its own terms. See the [license](LICENSE) and [notices](NOTICES.md).
+Free for personal and client projects, including commercial work. To redistribute the plugin itself, you need separate permission. [License](LICENSE) · [Third-party credits](plugins/web3-design-plugin/NOTICES.md)
