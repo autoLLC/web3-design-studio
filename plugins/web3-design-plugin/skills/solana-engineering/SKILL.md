@@ -15,6 +15,11 @@ Start at the requested layer. A read-only review stays read-only. A UI draft can
 | Compose, simulate, expire or recover a transaction | [Transaction lifecycle](references/transactions.md) | Intent matches reviewed effect, ambiguity blocks retries |
 | Programs, assets, authorities, extensions, Pump | [Programs and tokens](references/programs.md) | Approved account transitions and rejected mismatches |
 | Regression, infrastructure and release review | [Test matrix](references/testing.md) | Reproduction, isolated success, failure, unchanged state |
+| Client migration or version mismatch | [Client interop](references/client-interop.md) | Equivalent decoded effects and a recoverable read path |
+| Program harness or repeat delivery | [Distribution case](references/program-case.md) | Per-beneficiary debit and durable uniqueness |
+| Sponsor, relay, mobile return | [Sponsorship and recovery](references/sponsorship.md) | Explicit payer, bounded costs and a single tracked result |
+
+Run `python -B scripts/test_lifecycle.py` here for [synthetic state regressions](scripts/test_lifecycle.py). They exercise all six response orders for a return to the original account and late callbacks. The observations are assumed inputs, with one mock account string standing in for a complete identity. Real systems require authenticated scope, durable intent storage and independent transaction checks.
 
 1. Inspect the target repository, conventions, entry point, package manager, IDL, lockfiles and tests. Record the deployed program version separately from the installed client. Verify live API shapes against the relevant primary documentation and installed declarations. If offline, keep unknown compatibility explicit.
 2. Write a testable contract. Example for a fictional balance view — for one cluster, owner and mint, sum eligible spendable raw balances from its token program. A delayed response for an earlier account must leave the view unchanged. A denied request must show an error, never an invented zero.

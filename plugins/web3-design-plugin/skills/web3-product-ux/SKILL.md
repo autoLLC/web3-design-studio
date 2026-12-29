@@ -20,3 +20,5 @@ Keep analysis read-only unless asked to implement. Use simulated wallet adapters
 **Deliver a decision the user can inspect.** For design advice give the proposed screen order, main action, risky edge and next check. For a build provide working states, a narrow and wide capture, and proof of recovery. For an audit record the reproduction and consequence. Flag emulated-only checks.
 
 For an offline regression exercise run `node --test scripts/wallet.test.mjs` with Node 18+ from the skill directory. The [state model](scripts/wallet.mjs) is an example for a single pending intent. It has no wallet, provider, persistence or authorization powers.
+
+For keyboard obstruction, safe areas or wallet browsers, use [the phone layout guide](references/phone-and-shell.md). For changed quotes, interrupted signatures, approvals or conflicting receipts, rehearse [the wallet scenarios](references/wallet-scenarios.md).

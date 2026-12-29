@@ -5,6 +5,10 @@ description: "Direct a Web3 site, dapp, crypto product, token identity, redesign
 
 # Web3 Design Studio
 
+## Start from a fresh session
+
+When a job crosses skills, open [the agent guide](references/operator.md) and select one of [36 job routes](references/jobs.json). Each route gives the first decision, one to four relevant guides and a test that could overturn the result. With a local shell you can run `python -B scripts/studio.py route chart --mode build` from this folder or use `find` to locate a specific issue. A route is a reading list. The user's request still decides the scope. For a focused request go directly to its specialist. On a rejected design, look up [six worked cases](references/cases.md) before repeating a failed decision.
+
 Make the reference earn its place. Give a playful page a memorable visual verb, a clear touch cue and a joke grounded in the actual subject. For a chart, align the pointer, reading, time and unit. For a receipt, explicitly block a missing path or two conflicting observations with the same identity. In a small prototype, preserve these details before adding visual polish.
 
 

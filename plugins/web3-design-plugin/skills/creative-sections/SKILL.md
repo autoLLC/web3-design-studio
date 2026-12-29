@@ -17,3 +17,5 @@ Identify the shortest action worth taking, the visible consequence, and the evid
 6. **Break it.** Disable video, delay fonts, hide canvas, enlarge text, switch to reduced motion and reverse scroll halfway through. Preserve content, action and navigation. Check focus return, actual hit regions, long strings and empty history. Where possible capture both arrangements at matched sizes and fix the largest loss.
 
 Deliver the chosen page or requested plan with one sentence about the interaction that makes it recognizable. Keep optional references separate from approved facts. [Oversight sections](https://supply.madebyoversight.com/sections/free) and [MotionSites](https://motionsites.ai/) are research leads. Inspect actual behavior and rights before adopting anything.
+
+For a receipt, character campaign, public lookup or pinned story, choose a [worked composition](references/compositions.md) and rehearse its failure case.

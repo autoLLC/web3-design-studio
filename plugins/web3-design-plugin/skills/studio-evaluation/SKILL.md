@@ -7,6 +7,10 @@ description: "Explicitly test the plugin, benchmark outputs or demonstrate it wi
 
 Decide whether the request is a quick check, a compact matched trial, or a full production comparison. Use only local examples and isolated projects. The presence of a skill, tool, connection or rendered thumbnail cannot prove working behavior. Never connect a wallet, buy anything, run paid generations or publish during a test.
 
+## Validate the installation
+
+For a requested technical check read [the local suite and limitations](references/runner.md). The opt-in runner checks the delivered files without a live service. For an actual comparison choose one of the unfamiliar transfer tasks and test a fresh output. Never treat package checks as design quality scores.
+
 ## Quick offline exercise
 
 1. Open [the interactive specimen](assets/inspect.html) in a browser. It is a self-contained teaching example with synthetic reward records. Tap to reveal the qualifying rows, include exclusions and return. Try changing a value, reversing input, conflicting duplicates, an incomplete path, empty results and a failed source. Inspect keyboard, a narrow phone and a wide desktop. It must stay labeled as a demo, show the same selection on return, and keep an unavailable read distinct from zero.

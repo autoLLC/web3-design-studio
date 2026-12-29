@@ -13,3 +13,5 @@ Begin with the precise feature the person likes. Keep locked project decisions s
 5. **Compare again.** Pair equivalent captures after implementation. Fix the highest-impact mismatch within scope and repeat. Check phone controls, keyboard, coarse pointers, text zoom and motion preference. Explicitly distinguish emulation from real hardware. Test the original scope boundary too.
 
 A planning request ends with the map. A fidelity review ends with evidence and a prioritized correction. If implementation is requested, retain the mapping while building and include matching before/after views when allowed.
+
+For a screenshot, clip, exact crop or density mismatch, use [the reconstruction guide](references/reconstruction.md) for measured examples and a comparison protocol.

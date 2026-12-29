@@ -1,4 +1,4 @@
-# Web3 Design Studio 2.0
+# Web3 Design Studio 2.1
 
 Twenty skills for turning a rough Web3 idea into a working, recognizable product with inspectable evidence. Start in plain language. Try a focused review on something you already have.
 
@@ -7,6 +7,18 @@ Twenty skills for turning a rough Web3 idea into a working, recognizable product
 > Use the attached chart for cursor behavior only. Preserve my layout and theme. Build the interaction, test keyboard and touch, and show a failed feed.
 
 > Turn this rough note into a design brief. Pick a distinctive visual concept, describe the first useful action and give me the test most likely to expose a bad assumption.
+
+## For an agent starting without project history
+
+Begin with [the director](skills/web3-design-director/SKILL.md), identify the requested task and open just the matching specialist guides. The [agent guide](skills/web3-design-director/references/operator.md) explains how to keep the client, service and review passes consistent. The [36 job routes](skills/web3-design-director/references/jobs.json) work as a reading map even without code execution. Use [worked examples](skills/web3-design-director/references/cases.md) to decide what to change after feedback.
+
+For a dependable install check, see the [offline suite](skills/studio-evaluation/references/runner.md). The optional local index answers queries without sending the project to a service. Run from the plugin root.
+
+```sh
+python -B skills/web3-design-director/scripts/studio.py route receipt --mode build
+python -B skills/web3-design-director/scripts/studio.py find "stale response" --job chart
+python -B skills/studio-evaluation/scripts/check_studio.py --list
+```
 
 ## Choose a path
 

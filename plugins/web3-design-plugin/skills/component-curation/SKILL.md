@@ -13,3 +13,5 @@ Write what must change when someone interacts. Identify the existing stack, desi
 5. **Verify in the consuming app.** Inspect one busy and one broken view on desktop and phone. Test keyboard, rapid selection, delayed responses, dropped service, text zoom and motion preferences. Check the build and runtime console. Compare bundle and rendering cost if the choice adds machinery.
 
 If asked for curation only, return the chosen component, reason, alternatives rejected, source, rights status, adapter and test plan. If asked to implement, show its real import or local file, a rendered state, an exercised action and any remaining limitation. Never promise that a reference gallery, account or paid block comes with this plugin.
+
+For ambiguous controls, competing kits or searchable recipient selection, use [the control selection tree and adoption exercise](references/system.md).

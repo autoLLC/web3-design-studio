@@ -9,6 +9,8 @@ Ask what one question the graphic must answer. An explanation of a proposed poli
 
 ## Decision table
 
+When an apparently complete source event masks an unresolved destination, use [the bridge state machine](references/bridge-case.md) for guards, intervention and an accessible static alternative.
+
 | Question | Form | Critical distinction |
 |---|---|---|
 | Where does each unit end up? | Sankey or proportional ledger | One asset and time basis, reconciled costs and remainder |

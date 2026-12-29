@@ -31,3 +31,5 @@ For all 93 guides open [the index](references/components.md), then only the chos
 5. For a build, report the source path, component, interaction checked and evidence. For advice give the smallest mapping, trade-offs and fallback. Never claim that a guide or screenshot proves installation.
 
 Source guides and snapshots courtesy of PanelUI, under the included MIT notice. See [web documentation](https://panelui.dev/docs/web) and [upstream](https://github.com/panel-ui/PanelUI).
+
+For trades, OHLC charts or feed changes, use [the candlestick integration guide](references/chart-integration.md) with its [offline adapter](scripts/series.mjs) and [regression tests](scripts/series.test.mjs).

@@ -17,6 +17,8 @@ Start with the approved brief, installed build, revision, destination and curren
 
 ## Optional local capture
 
+For release candidates, metadata, native shells or an apparent pass that conflicts with a visitor report, use [the release case](references/release-case.md) before relying on automatic checks.
+
 With Python Playwright and Chromium already available, run from this skill's directory on a trusted, read-only, synthetic loopback fixture. Read [capture scope](references/capture.md) first. Use an unused private output folder outside the plugin and public tree.
 
 ```sh

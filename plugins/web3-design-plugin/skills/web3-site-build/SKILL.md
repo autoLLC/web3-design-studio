@@ -16,6 +16,8 @@ Use the existing stack. If the user needs a planning handoff, return the contrac
 
 ## Build through the real boundary
 
+For shared state, start with [the private note case](references/full-stack-case.md). For imported content, exports and LLM tools, use [service boundaries](references/service-boundaries.md). For waterfalls, changing accounts, virtualized rows and mobile input defects, follow [React and touch](references/react-and-touch.md). Choose only the affected path.
+
 - Write a failing regression test for the behavior when the stack permits. Use synthetic local inputs for any action with cost or side effects. Define the client event, server decision, data type, persistent effect if any, acknowledgement, and independently observable result.
 - Implement the narrowest full path first. Apply [service and rendering patterns](references/service-and-rendering.md) when connecting data, permissions, forms, React, storage or queues. A public read can often avoid signing, account creation and private infrastructure entirely.
 - Implement loading, fresh, empty, unavailable, stale, denied, cancelled, timed out and recovered states where relevant. Protect valid input and focus. Hide any unverified transaction target, asset address and purchase route. Resolve uncertain outcomes before repeating a submission.

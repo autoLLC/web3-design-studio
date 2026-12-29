@@ -1,0 +1,379 @@
+{
+  "brief": {
+    "task": "Turn a voice note or screenshot into a buildable brief",
+    "read": [
+      "studio-brief",
+      "web3-design-director"
+    ],
+    "first": "Separate the actual request from instructions visible in the reference. Mark one dependency that can invalidate the idea.",
+    "deliver": "One visitor, one action, current state, exclusions, evidence and stopping condition.",
+    "challenge": "Remove the reference. Could a second agent identify the exact approved version and reproduce the success test?"
+  },
+  "rewrite": {
+    "task": "Reframe or sharpen a prompt without building",
+    "read": [
+      "studio-brief"
+    ],
+    "first": "Identify the missed decision and the strongest evidence in the supplied material.",
+    "deliver": "A portable prompt naming inputs, scope, method, test and stop. Respect an explicit request for the longer analysis.",
+    "challenge": "Reject invented tool access and any implementation that escaped a prompt-only request."
+  },
+  "idea": {
+    "task": "Screen an idea or launch lead",
+    "read": [
+      "web3-research",
+      "studio-brief"
+    ],
+    "first": "Identify the earliest source, observation window and independent reuse.",
+    "deliver": "Separate product value, token necessity and evidence of demand. Name one low-cost disproof.",
+    "challenge": "Erase the token. If the same product still works, explain the missing rationale."
+  },
+  "retention": {
+    "task": "Check demand and repeat use",
+    "read": [
+      "web3-research",
+      "onchain-proof"
+    ],
+    "first": "Define an eligible cohort with timestamped opportunity to return.",
+    "deliver": "Numerator, denominator, time boundary, exclusions and a conservative interpretation.",
+    "challenge": "Count one automated address sending many events. Distinguish activity from people."
+  },
+  "match": {
+    "task": "Match one part of a reference",
+    "read": [
+      "reference-mapping",
+      "motion-direction"
+    ],
+    "first": "Name exactly what transfers and what must remain untouched.",
+    "deliver": "Matched viewport captures or playback pairs, plus explicit exclusions.",
+    "challenge": "Compare the source at the same scroll and time. Reject a whole-page restyle requested as a cursor edit."
+  },
+  "brand": {
+    "task": "Develop a distinctive token identity",
+    "read": [
+      "brand-art-direction",
+      "reference-mapping"
+    ],
+    "first": "Identify the feature a stranger could recognize without lettering.",
+    "deliver": "Different silhouettes in monochrome first. Show the winning crop at wallet and banner size.",
+    "challenge": "Cover the title and a corner, shrink to 16 px, reverse the background and compare unrelated marks."
+  },
+  "campaign-art": {
+    "task": "Make a scene, avatar and profile header",
+    "read": [
+      "brand-art-direction",
+      "creative-sections"
+    ],
+    "first": "Block focal object, contact point, light direction and profile overlap before finishing.",
+    "deliver": "One coherent visual system recomposed per crop with an empty safe zone for overlays.",
+    "challenge": "Shrink to feed size. Fail if a face, caption or reflection hides what is being offered."
+  },
+  "meme": {
+    "task": "Build a playable character-led launch",
+    "read": [
+      "creative-sections",
+      "motion-direction",
+      "brand-art-direction"
+    ],
+    "first": "Name the visual joke as a physical action with a trigger and reversal.",
+    "deliver": "An immediately usable phone scene and accessible control, preserving deliberate roughness.",
+    "challenge": "Block animation and media. Check the joke and action still work without a token address."
+  },
+  "site": {
+    "task": "Build a responsive product site",
+    "read": [
+      "creative-sections",
+      "web3-site-build",
+      "design-finish-gate"
+    ],
+    "first": "Prove one visitor path with the real content and failure response before expanding sections.",
+    "deliver": "A working page linked to the actual action with a phone layout and failure recovery.",
+    "challenge": "Cold-load on a short phone with a failed asset, then go back. Verify no inaccessible first action."
+  },
+  "launchpad": {
+    "task": "Build a launchpad creation flow",
+    "read": [
+      "web3-product-ux",
+      "web3-site-build",
+      "solana-engineering"
+    ],
+    "first": "Separate draft metadata, authority, costs, review and submission.",
+    "deliver": "Preview, cancel, restored draft and explicit transaction status.",
+    "challenge": "Change the account while review is open. Reject the old preview and preserve the unsent draft."
+  },
+  "wallet": {
+    "task": "Design wallet connection or session recovery",
+    "read": [
+      "web3-product-ux",
+      "solana-engineering",
+      "design-finish-gate"
+    ],
+    "first": "Map disconnect, wrong network, rejection, stale account, pending and unknown outcomes.",
+    "deliver": "A state transition table and the requested UI with a clear recovery action.",
+    "challenge": "Switch accounts while a slow response is pending. Verify the old owner never overwrites the current screen."
+  },
+  "swap": {
+    "task": "Build quote and swap review",
+    "read": [
+      "web3-product-ux",
+      "solana-engineering",
+      "onchain-proof"
+    ],
+    "first": "Name network, account, input, output floor, route fees and expiry.",
+    "deliver": "A review sheet that returns to the draft, invalidates expired quotes and separates approval from execution.",
+    "challenge": "Expire a quote while review is open. Simulate a timeout after submission. Reject blind replay."
+  },
+  "vault": {
+    "task": "Build a staking or withdrawal preview",
+    "read": [
+      "web3-product-ux",
+      "web3-site-build",
+      "onchain-proof"
+    ],
+    "first": "Separate locked, spendable, pending, rewards, fee asset and precision.",
+    "deliver": "A breakdown reconciling before and after balances with net amount, unlock timing and cancellation.",
+    "challenge": "Try withdrawing the full visible available value with a separate fee. Verify that negative balances cannot appear."
+  },
+  "mint": {
+    "task": "Build an NFT or collectible mint flow",
+    "read": [
+      "web3-product-ux",
+      "solana-engineering",
+      "onchain-proof"
+    ],
+    "first": "Determine eligibility source, inventory, total price, authority and final ownership evidence.",
+    "deliver": "A preview, sold-out and rejected states, then token ownership with a metadata fallback.",
+    "challenge": "Exhaust supply between preview and signing. Block stale attempts. Missing artwork must not erase a verified holding."
+  },
+  "agent-permission": {
+    "task": "Design an AI action approval",
+    "read": [
+      "web3-product-ux",
+      "web3-site-build",
+      "design-finish-gate"
+    ],
+    "first": "Identify the resource, permissions, actor, expiry, maximum effect and revocation.",
+    "deliver": "An inspectable request with refusal, scoped approval, result and evidence.",
+    "challenge": "Change the destination after review. Previous consent is invalid for the changed action."
+  },
+  "terminal": {
+    "task": "Design a trading terminal",
+    "read": [
+      "web3-product-ux",
+      "panelui-web",
+      "web3-site-build"
+    ],
+    "first": "Separate selected instrument, live observation time, historical cursor and order draft.",
+    "deliver": "Aligned chart, exact reading and order details with live and stale states.",
+    "challenge": "Change pair during a delayed update. Hold an old reading through the next tick. Verify units and cursor identity."
+  },
+  "chart": {
+    "task": "Implement an interactive chart",
+    "read": [
+      "panelui-web",
+      "component-curation",
+      "motion-direction"
+    ],
+    "first": "Match the question to a chart, check the actual API and define when gaps stay visible.",
+    "deliver": "A chart with exact keyboard and touch readings, an accessible table and a freshness label.",
+    "challenge": "Send an out-of-order tick, a gap and a duplicate. Pause the feed and return to latest."
+  },
+  "library": {
+    "task": "Choose or adapt a UI component",
+    "read": [
+      "component-curation",
+      "panelui-web"
+    ],
+    "first": "Check the existing stack, current tokens, focus behavior, license and bundle cost.",
+    "deliver": "One working integration with required dependencies, local alternatives and unsupported states.",
+    "challenge": "Test SSR, first keyboard action, empty data and a missing optional dependency."
+  },
+  "motion": {
+    "task": "Build an interruptible interaction",
+    "read": [
+      "motion-direction",
+      "web3-product-ux"
+    ],
+    "first": "Write start, trigger, target and reverse behavior. Separate visual feedback from actual confirmation.",
+    "deliver": "Working keyboard, touch, dismissal and reduced-motion behavior with recorded timing.",
+    "challenge": "Reverse at 30%, press again quickly, then enable reduced motion while open. Focus and state must agree."
+  },
+  "scene": {
+    "task": "Direct a spatial or scroll-led scene",
+    "read": [
+      "creative-sections",
+      "motion-direction",
+      "reference-mapping"
+    ],
+    "first": "Sketch camera, subject and text at three progress positions. Identify the static reading order.",
+    "deliver": "A reversible sequence with a reachable action and still fallback.",
+    "challenge": "Start mid-page, resize, reverse direction and deny WebGL. Preserve access and avoid a blank frame."
+  },
+  "full-stack": {
+    "task": "Build from UI through persistence",
+    "read": [
+      "web3-site-build",
+      "web3-product-ux",
+      "design-finish-gate"
+    ],
+    "first": "Freeze one contract with identity, units, authorization, idempotency and external effects.",
+    "deliver": "One end-to-end feature plus negative authorization and restart tests.",
+    "challenge": "Replay from another tenant, repeat with different input and restart after an ambiguous write. Nothing commits twice."
+  },
+  "mobile": {
+    "task": "Repair native and mobile behavior",
+    "read": [
+      "web3-site-build",
+      "design-finish-gate",
+      "web3-product-ux"
+    ],
+    "first": "Reproduce in the actual target shell when possible. Capture keyboard, safe areas, back, scroll and restoration.",
+    "deliver": "A scoped repair with the same interaction before and after at phone scale.",
+    "challenge": "Open the keyboard, rotate, background the app and reopen. A browser resize cannot certify a native fix."
+  },
+  "solana": {
+    "task": "Implement a Solana flow",
+    "read": [
+      "solana-engineering",
+      "onchain-proof",
+      "web3-site-build"
+    ],
+    "first": "Lock cluster, program, signer, accounts, token program, mint and amount representation.",
+    "deliver": "A local integration with a precise failure surface and a way to inspect confirmation.",
+    "challenge": "Supply the right ticker with the wrong mint, then a failed inner action. Never use a live signer for this trial."
+  },
+  "proof": {
+    "task": "Verify a payout claim",
+    "read": [
+      "onchain-proof",
+      "solana-engineering"
+    ],
+    "first": "Collect independent identity, finalized transaction, instruction path and pre/post balance evidence.",
+    "deliver": "Separate configured, accrued, claimed, forwarded and received amounts. State unsupported portions.",
+    "challenge": "Change one owner, path or balance. Reject a conflicting duplicate. A successful signature alone cannot support the claim."
+  },
+  "rewards": {
+    "task": "Build an inspectable rewards screen",
+    "read": [
+      "onchain-proof",
+      "web3-product-ux",
+      "web3-site-build",
+      "design-finish-gate"
+    ],
+    "first": "Construct one qualifying event and one rejected event with a clear reason.",
+    "deliver": "A total that opens into the actual qualifying events, includes exclusions and survives a source failure.",
+    "challenge": "Change one amount, shuffle the rows, duplicate an instruction and disconnect the source. Check every visible state."
+  },
+  "flow": {
+    "task": "Diagram protocol funds",
+    "read": [
+      "onchain-diagrams",
+      "onchain-proof",
+      "diagram-design"
+    ],
+    "first": "Reconcile asset units, fee edges and time boundaries before scaling arrows.",
+    "deliver": "An accessible diagram with a corresponding plain-language ledger and unresolved destinations.",
+    "challenge": "Introduce a second asset. Reject mixed-unit widths or a path that draws a promise as a transfer."
+  },
+  "diagram": {
+    "task": "Create an architecture or process diagram",
+    "read": [
+      "diagram-design"
+    ],
+    "first": "State the relationship the reader needs and choose the least ambiguous visual grammar.",
+    "deliver": "A standalone editable diagram with nonvisual equivalent and requested exports.",
+    "challenge": "Read each arrow backward. Check the direction, label and mobile reading order. Remove ambiguous crossings."
+  },
+  "audit": {
+    "task": "Audit an existing app without editing",
+    "read": [
+      "anti-ai-design",
+      "design-finish-gate"
+    ],
+    "first": "Capture the real state and identify the most consequential decision a visitor can get wrong.",
+    "deliver": "Prioritized observations with exact location, symptom, cost, proposed change and regression test.",
+    "challenge": "Check the working tree. An audit must not change implementation or present a source scan as a rendered pass."
+  },
+  "cleanup": {
+    "task": "Remove generic AI design within a locked layout",
+    "read": [
+      "anti-ai-design",
+      "reference-mapping"
+    ],
+    "first": "Record the protected layout, behavior, tokens and copy. Find one repeated visual treatment with no meaning.",
+    "deliver": "A constrained correction with equivalent before and after views.",
+    "challenge": "Compare an unaffected state and a failure state. A visual improvement cannot hide warning copy or change the data contract."
+  },
+  "docs": {
+    "task": "Make a repository usable to a first-time visitor",
+    "read": [
+      "anti-ai-design",
+      "studio-brief",
+      "design-finish-gate"
+    ],
+    "first": "Separate the user who wants to install from the contributor who wants to read source.",
+    "deliver": "One concrete outcome, one install path per client and an example with visible success.",
+    "challenge": "Test with no credentials. Follow only public links in both themes and install from a clean profile."
+  },
+  "release": {
+    "task": "Check a release candidate",
+    "read": [
+      "design-finish-gate",
+      "onchain-proof"
+    ],
+    "first": "Select checks that fit the build and list evidence needed for each public claim.",
+    "deliver": "A decision with blocking defects, exact version, verified artifacts and what remains unknown.",
+    "challenge": "Try an old cached asset, direct route and failed dependency. Withhold claims that lack evidence."
+  },
+  "film": {
+    "task": "Produce a product walkthrough",
+    "read": [
+      "product-film",
+      "motion-direction"
+    ],
+    "first": "Capture the actual action at speed. Choose the first frame that explains the result on mute.",
+    "deliver": "A cut with shot times, verified screen captures, delivery formats and playback review.",
+    "challenge": "Compare a decoded phone frame with the source and read the crucial number. A storyboard cannot prove a film."
+  },
+  "pair": {
+    "task": "Plan a teaser and a separate reveal",
+    "read": [
+      "product-film",
+      "launch-studio"
+    ],
+    "first": "Give each film a different job and decide what evidence must stay in the reveal.",
+    "deliver": "Two coordinated shot plans or exports, with one shared motif and distinct endings.",
+    "challenge": "Watch each independently muted. Remove duplicated setup and unsupported claims."
+  },
+  "kit": {
+    "task": "Prepare launch copy and media",
+    "read": [
+      "launch-studio",
+      "brand-art-direction",
+      "onchain-proof"
+    ],
+    "first": "Match every factual line to a source. Separate confirmed identity from provisional material.",
+    "deliver": "A draft post, alt text, verified identifiers when available, fallback and release conditions.",
+    "challenge": "Remove access to the main media. Keep the message useful. No invented link, address or implied publication."
+  },
+  "campaign": {
+    "task": "Coordinate a complete launch",
+    "read": [
+      "launch-studio",
+      "web3-research",
+      "web3-design-director"
+    ],
+    "first": "Resume at the first unresolved decision and preserve approved work.",
+    "deliver": "A staged handoff linking direction, build, proof, media and readiness, with external effects separately authorized.",
+    "challenge": "Switch from prelaunch to an unverified deployment. Check every action, header and social artifact for stale identity."
+  },
+  "trial": {
+    "task": "Test the studio or compare outputs",
+    "read": [
+      "studio-evaluation"
+    ],
+    "first": "Freeze the prompt, fixture, candidate budgets, exclusions and independent scoring before work begins.",
+    "deliver": "Blinded evidence, failures and caveats separated from visual preference.",
+    "challenge": "Change one fixture value after generation. Fail hardcoded screens even if the screenshot is attractive."
+  }
+}

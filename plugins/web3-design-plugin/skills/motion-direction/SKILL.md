@@ -21,3 +21,5 @@ For direction only give a compact cue sheet with times, trigger, affected proper
 ## Local interaction exercise
 
 Open [the selection and reversal example](assets/selection.html). Press Left and Right rapidly, then Home and End. The highlighted track reverses from the rendered position. Text, keyboard focus and the accessible selected state change synchronously. Toggle the explanation mid-transition. Escape closes it and returns focus. Enable reduced motion while moving. The CSS transition is removed immediately without losing the chosen amount. Use this separation of state and movement for real application tabs. Never let an easing callback decide which record is authoritative.
+
+For drag, spring release, interruption, clipping or dropped frames, use [the gesture and motion guide](references/physics.md).

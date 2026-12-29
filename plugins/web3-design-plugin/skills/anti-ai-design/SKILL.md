@@ -15,3 +15,5 @@ description: "Critique, unslop, clean up or polish an AI-looking website, dapp o
 Report the strongest improvement or finding first. Never claim that a browser, user or separate reviewer passed a design based on a source scan. Translate “make it premium” into a visible correction, such as aligning changing figures while the drawer opens, rather than adding effects.
 
 For detailed visual review, public documentation, README or an implementation handoff, open [the diagnostic field guide and worked withdrawal case](references/field-guide.md). Choose only the relevant symptom. Preserve approved structure, and verify one failure that a more attractive surface could hide.
+
+For a targeted cleanup, inconsistent controls or an unclear empty state, use [the repair lab](references/repair-lab.md) to protect the approved design and reproduce the defect.

@@ -9,6 +9,8 @@ Start at the requested stage. A post request needs source checks and copy. It do
 
 ## Work through the evidence
 
+For stage selection, identity tests or late changes, use [the dependency and direction guide](references/stage-decisions.md). For a launch sequence, post rewrite, fallback or correction, use [the campaign playbook](references/campaign.md).
+
 1. **Find the reason.** Check the original artifact and author, timing, independent reuse, competing mints, comparable failures and audience. Decide whether the product works alone and what needs a chain. When available, use `web3-research`. Distinguish interest in the product from interest in a token.
 2. **Choose the identity.** Derive the name, ticker if applicable, silhouette and first line from the same recognizable behavior. Check pronunciation, truncation, risk of implying affiliation and existing names. For new marks, compare four genuinely different forms at actual feed size. Keep a chosen identity fixed.
 3. **Map the visit.** Assign one purpose to each reference. Plan a phone-first view with a concrete action and inspectable result. Choose the strongest of two distinct compositions if direction is open. A useful tool may start directly on the working interface.

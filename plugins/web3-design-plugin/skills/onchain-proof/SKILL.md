@@ -21,6 +21,8 @@ Work read-only with authorized public or explicitly supplied data. Do not connec
 
 ## Practice offline
 
+For disputed distributions, follow [the worked round](references/round-case.md) and run `python -B scripts/test_round.py` here. For a migrating curve, incorrect pool, address action or reward mode use [the market case](references/market-case.md).
+
 Use [the exercise](references/exercise.md) to test signed-out history and integer totals. From this skill directory run:
 
 ```sh

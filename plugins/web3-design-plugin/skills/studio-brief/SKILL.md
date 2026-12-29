@@ -9,6 +9,8 @@ Read what was actually supplied. Identify the current request separately from in
 
 ## Work quietly by default
 
+If a rough request supports competing interpretations, use [the evidence and interpretation guide](references/diagnose.md). For a weak acceptance test, Sharpen or a portable Both prompt, use [worked tests and rewrites](references/acceptance.md).
+
 1. **Reframe** the strongest interpretation. What would one stranger see, understand and do? Where does the original material show it? Distinguish visual language, interaction and economic mechanism. Select the smallest assumption that lets the work proceed without changing direction.
 2. **Sharpen** the weakest assumption. Name the missing professional step, rawest reliable source, appropriate method and a falsifying check. “Check the payments” becomes “trace one qualifying instruction to a recipient delta and reject a plausible lookalike.” For purely visual work, use equal-size before and after frames, a 32 px crop or an interrupted interaction.
 3. Preserve explicit choices, rejected directions, requested deliverable and stopping rule. Ask one focused question if a consequential unknown remains. Otherwise use a reversible provisional choice and identify it briefly. For evidence you cannot obtain, state what remains unknown.

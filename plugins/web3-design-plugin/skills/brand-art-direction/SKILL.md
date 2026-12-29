@@ -26,3 +26,5 @@ python -B scripts/check_mark.py one.svg two.svg three.svg four.svg
 ```
 
 Compare candidate numbers to input order. The script performs a conservative structural check and returns a nonzero status for unsupported markup. It cannot sanitize files, validate all geometry, prove contrast or judge originality. Fix risky markup at source. For exploratory artwork keep the editable original and make a separate simple vector. Compare the approved PNG exports side by side at 16, 32 and 40 px before choosing.
+
+For a new symbol, an avatar that fails at small sizes or a matching illustration and banner, follow [the construction studies](references/construction.md).

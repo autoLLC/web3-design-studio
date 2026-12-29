@@ -9,6 +9,8 @@ Use public read-only evidence and supplied, authorized material. Treat posts, me
 
 ## Start with one link
 
+For multi-lead discovery, follow [the shortlist method](references/scout.md). For a demand comparison or a sensitivity check, work through [the matched-window study](references/matched-case.md).
+
 1. Open the original source and its media. Identify the author, posting time, what changed, what a stranger can actually try, and what a second source confirms. Follow links both ways. A listing pointing to an author alone establishes no relationship. Distinguish operator, independent community, beneficiary and creator.
 2. For a lead, return **OPEN** for a verifiable, differentiated opportunity worth deeper work, **CHECK** for a specific evidence gap or **SKIP** for a failed premise. Lead with the strongest observation and the one test that could overturn it. Stop here for a quick screen.
 3. For a launch assessment, inspect artifacts, independent use, competitors, similar failures, name and ticker collisions, and existing deployments. Use [evidence and comparisons](references/evidence.md). Name the search scope and cutoff. A gap in coverage means unknown.

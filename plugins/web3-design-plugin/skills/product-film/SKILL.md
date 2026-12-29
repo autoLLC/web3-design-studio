@@ -12,6 +12,8 @@ Select one edit plan from [formats and cuts](references/cuts.md). Preserve the r
 
 ## Capture
 
+For a short cut, fractional frame rate, timed captions or safe-area conflict, use [the offline edit planner](references/edit-planning.md). For a paired release, shot staging, a reshoot decision or a failed encode, use [the production playbook](references/production.md).
+
 1. Open the exact build, recording and approved direction. Watch supplied footage at normal speed before inspecting key frames. Record the viewer, first readable action, visible proof, destination and strongest honest opening. Separate private notes from public copy. Clear rights for fonts, footage, brand assets and sound before use.
 2. Capture an authorized demo profile with sanitized data. Avoid real fund movement, signatures, trading, private tabs and identifiable balances. Keep visible demo and pending labels in every crop where those states matter. A proposed feature can appear as a labeled prototype only.
 3. Record each shot's version, identifier, CSS viewport, device scale, capture resolution and subject bounds. Use high-density captures where available. Preserve the input, necessary wait and actual result. If time is compressed, disclose it where speed matters. Never substitute a different transaction for the demonstrated one.
