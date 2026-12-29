@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Design and build Web3 sites, wallets, dashboards, identity systems, motion and launch media. Check interaction quality and verify on-chain claims.",
-    "version": "2.0.0"
+    "version": "2.0.1"
   },
   "plugins": [
     {
       "name": "web3-design-plugin",
       "source": "./plugins/web3-design-plugin",
       "description": "Design and build Web3 sites, wallets, dashboards, identity systems, motion and launch media. Check interaction quality and verify on-chain claims.",
-      "version": "2.0.0"
+      "version": "2.0.1"
     }
   ]
 }
