@@ -25,6 +25,12 @@ python scripts/check_page.py http://127.0.0.1:4173/ --primary "main button[data-
 
 Otherwise use the host's approved preview tools and the same manual matrix. Inspect images yourself. A tool report alone cannot certify visual quality, security or accessibility.
 
+## Rehearse a failure and recovery
+
+If Node and Playwright are already available to the script, run [the keyboard exercise](scripts/test_keyboard.cjs) with `node scripts/test_keyboard.cjs` from this directory. Append `--chrome` to use an installed Chrome browser. It runs only an embedded offline fixture at 320 and 1280 pixels. It checks Escape, focus return, decline, retry, delayed data after an account change, narrow-screen overflow and a simulated tap. The passive page capture above never clicks.
+
+Port the assertions to the project's own test harness with mock adapters. Hold a response, change accounts, then release the old response. Confirm the old receipt never appears, even briefly. Repeat the same action after returning to the original account. Record the build and observed result. The exercise alone proves nothing about a delivered app or physical device.
+
 ## Decision
 
 Deliver the most consequential finding first. For each issue provide the route, device and trigger, expected and observed result, impact, evidence and smallest remedy. Separate blocked checks from failures. Pick one recommendation.

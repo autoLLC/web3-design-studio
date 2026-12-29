@@ -13,3 +13,5 @@ description: "Critique, unslop, clean up or polish an AI-looking website, dapp o
 5. **Check the actual change.** Compare equivalent captures after authorized fixes. Exercise focus, hover, tap, pending, unavailable and recovery. Check a narrow landscape screen and 200% text enlargement. Look at the intermediate animation too. Recheck the locked boundaries.
 
 Report the strongest improvement or finding first. Never claim that a browser, user or separate reviewer passed a design based on a source scan. Translate “make it premium” into a visible correction, such as aligning changing figures while the drawer opens, rather than adding effects.
+
+For detailed visual review, public documentation, README or an implementation handoff, open [the diagnostic field guide and worked withdrawal case](references/field-guide.md). Choose only the relevant symptom. Preserve approved structure, and verify one failure that a more attractive surface could hide.

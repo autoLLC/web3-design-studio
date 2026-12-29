@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "web3-design-plugin",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Design and build Web3 sites, wallets, dashboards, identity systems, motion and launch media. Check interaction quality and verify on-chain claims.",
   "author": {
     "name": "Web3 Design Studio"
@@ -44,7 +44,7 @@
         ]
       },
       "publication": {
-        "release_notes": "Version 2.0 adds eleven specialist workflows and expands the existing nine. Includes an offline receipt exercise, 93 PanelUI component guides, 13 source components, 245 diagram examples and checks for mobile layouts, motion, proof and release artifacts."
+        "release_notes": "Version 2.0.1 adds a detailed UI review guide, interactive chart and motion examples, SVG checks, a synthetic transfer check, persistent request tests and keyboard exercises. Includes 93 PanelUI guides, 13 component bundles and 245 diagram examples."
       }
     }
   }

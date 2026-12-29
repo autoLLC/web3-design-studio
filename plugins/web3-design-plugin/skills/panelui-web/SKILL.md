@@ -9,6 +9,8 @@ Build the smallest control that answers the question. Respect the project’s ex
 
 ## Choose the view
 
+Open the [offline price inspector](examples/price-inspector.html) in a browser to try inspection, range selection and stale or missing observations with fictional data. It runs in plain HTML and JavaScript. Use the [React mapping](references/recipes.md) to reproduce its behavior with the bundled component sources.
+
 | What the visitor needs | Start here | Avoid |
 |---|---|---|
 | Enter a precise amount or compare a quote | [Currency input](references/components/currency-input.md) and [Exchange](references/components/exchange.md) | Floating-point settlement math, silent rounding or two simultaneous input owners |

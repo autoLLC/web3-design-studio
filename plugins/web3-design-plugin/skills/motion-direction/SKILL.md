@@ -17,3 +17,7 @@ Define the cause, visible response and resting state. Reserve larger movement fo
 6. **Inspect playback.** Review moving evidence at phone size on mute. Verify the first and resting frames, interaction latency, clipping and legibility. Screenshots prove composition only. Report exactly which environment and movement you checked.
 
 For direction only give a compact cue sheet with times, trigger, affected property, interruption, final state and fallback. For a build implement the move, exercise failures and remove anything competing with the action.
+
+## Local interaction exercise
+
+Open [the selection and reversal example](assets/selection.html). Press Left and Right rapidly, then Home and End. The highlighted track reverses from the rendered position. Text, keyboard focus and the accessible selected state change synchronously. Toggle the explanation mid-transition. Escape closes it and returns focus. Enable reduced motion while moving. The CSS transition is removed immediately without losing the chosen amount. Use this separation of state and movement for real application tabs. Never let an easing callback decide which record is authoritative.

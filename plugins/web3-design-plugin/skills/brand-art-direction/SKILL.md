@@ -16,3 +16,13 @@ Write the thing a stranger should recognize, the smallest place it appears, and 
 5. **Check the exported files.** For a mark, open [the offline crop inspector](scripts/crops.html) locally and select a square PNG export. It displays actual-size crops on two grounds, including a corner obstruction. Test the banner with the profile overlap set to the destination's measured position. Inspect the live placement too. Measurements can flag clipping, but recognition is a visual decision.
 
 Deliver the chosen direction, the reason it survived the smallest crop, the requested source and exports, and any unverified rights or placements. If the job stops at critique, report failures without creating files. Keep candidate histories and owner information out of public assets.
+
+## Check a technical mark
+
+For a simple vector master, run the [optional SVG preflight](scripts/check_mark.py) with Python 3.10+ from this skill directory. Use trusted local candidate files only. Run [the regression tests](scripts/test_mark.py) with `python -B scripts/test_mark.py`.
+
+```sh
+python -B scripts/check_mark.py one.svg two.svg three.svg four.svg
+```
+
+Compare candidate numbers to input order. The script performs a conservative structural check and returns a nonzero status for unsupported markup. It cannot sanitize files, validate all geometry, prove contrast or judge originality. Fix risky markup at source. For exploratory artwork keep the editable original and make a separate simple vector. Compare the approved PNG exports side by side at 16, 32 and 40 px before choosing.

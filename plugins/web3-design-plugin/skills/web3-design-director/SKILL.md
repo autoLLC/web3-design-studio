@@ -43,6 +43,10 @@ Use the named skill through the host, or open the sibling folder's SKILL.md if a
 | Release QA or existing build review | design-finish-gate | onchain-proof for financial statements |
 | Explicit plugin comparison or demo | studio-evaluation | keep fixtures isolated |
 
+## Use the tools when a request matches
+
+For an app or a README that feels generic, apply the anti-ai-design field guide to the actual rendered view. Name what the reader would do first and what it costs to be wrong. For chart interactions, use the PanelUI price inspector as a behavior reference and the React recipes for the implementation. For interruptible tabs and details use the motion selection exercise. For a logo, check the source and the smallest actual crop. For financial UI, separate the onchain-proof transfer exercise from the web3-site-build durable write exercise. Passing a synthetic test cannot establish a live transfer. For a keyboard regression use the design-finish-gate synthetic exercise. Ask before running unrelated code or connecting to services.
+
 ## Lead a substantial build
 
 1. Select the closest visitor task in [product patterns](references/products.md). If direction is open, try two materially different compositions and choose on comprehension, recognition, feasibility and action. When the direction is approved, preserve it. Before creating visual polish, prove the hardest behavior independently.

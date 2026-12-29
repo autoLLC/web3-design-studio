@@ -29,3 +29,5 @@ python -B scripts/test_receipts.py
 ```
 
 These standard-library Python 3.9+ scripts work only on synthetic normalized input. They cannot authenticate a transaction. Do not ship training rows to a live screen. For implementation details use solana-engineering. For a flow illustration use onchain-diagrams.
+
+Before trusting normalized events, run [the transfer regression](scripts/test_transfer.py) with `python -B scripts/test_transfer.py`. It cross-checks [one synthetic parsed response](fixtures/transfer.json) with a fixed signer, an inner checked transfer at path 0.0, reordered balance rows and an independent native fee. It tests amounts beyond JavaScript's safe integer range. Treat mismatches and malformed input as unresolved. This narrowly scoped exercise assumes one legacy transaction, one fee payer and no token extensions. It cannot establish network provenance, validate signatures, decode arbitrary programs or verify a live payment.

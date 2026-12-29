@@ -24,6 +24,8 @@ Use the existing stack. If the user needs a planning handoff, return the contrac
 
 ## Verify
 
+For installed apps, apply [desktop shell and React Native checks](references/native.md). For durable writes, run [the SQLite regression](scripts/test_intents.py) with `python -B scripts/test_intents.py` from this skill directory. The offline example uses disposable storage and fake sessions to exercise concurrent duplicates, changed payloads, permission loss, tenant isolation and retry after an uncertain outcome. It reopens connections and simulates worker decisions. It does not authenticate users or deliver external effects. Reproduce the race and a process restart against the project's own disposable database.
+
 Run targeted tests after each correction. For stateful reads, see [the trace exercise](references/trace.md). Replay the synthetic sample with `python scripts/check_states.py references/demo-trace.json` from this skill directory. Then capture a trace from the actual local app using its test harness. A passing sample tests the checker alone.
 
 Run the project's formatter check, lint, types, regression suite and production build where defined. Preview the build on loopback and test the first action by keyboard and touch, narrow and wide. Exercise the failure path, back navigation, refresh, repeated input, unavailable provider, reduced motion, long text and missing media. Inspect the diff and generated outputs. If available, use `design-finish-gate` for the final audit.
