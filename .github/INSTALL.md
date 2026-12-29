@@ -4,7 +4,7 @@ Pick the app you use. Install once per app. You do not need to download the repo
 
 ## ChatGPT on the web
 
-1. [Download the ChatGPT ZIP](https://web3-design-studio.vercel.app/Web3-Design-Studio-2.0.1-OpenAI.zip). Leave it zipped.
+1. [Download the ChatGPT ZIP](https://web3-design-studio.vercel.app/Web3-Design-Studio-2.1.0-OpenAI.zip). Leave it zipped.
 2. In ChatGPT on the web, open **Plugins** and choose **Add ZIP file**. Select the file you downloaded.
 3. Open **Web3 Design Studio** and send the [first request](#first-request) below.
 
@@ -12,7 +12,7 @@ ZIP import depends on your account and workspace permissions. If the button is m
 
 ## Claude on the web
 
-1. [Download the Claude ZIP](https://web3-design-studio.vercel.app/Web3-Design-Studio-2.0.1-Claude-Chat.zip). Leave it zipped.
+1. [Download the Claude ZIP](https://web3-design-studio.vercel.app/Web3-Design-Studio-2.1.0-Claude-Chat.zip). Leave it zipped.
 2. Open **Customize → Skills**. Choose the option to upload a skill and select your ZIP.
 3. Enable Web3 Design Studio and code execution. Start a new chat and send the [first request](#first-request).
 
@@ -47,7 +47,7 @@ Start a new session. Type `/web3-design-plugin:web3-design-director` followed by
 <details>
 <summary>Use Claude Code for one session without adding a marketplace</summary>
 
-[Download the Claude Code ZIP](https://web3-design-studio.vercel.app/Web3-Design-Studio-2.0.1-Claude-Code.zip) and extract it. In the folder that contains the extracted `web3-design-plugin` directory, run the following command.
+[Download the Claude Code ZIP](https://web3-design-studio.vercel.app/Web3-Design-Studio-2.1.0-Claude-Code.zip) and extract it. In the folder that contains the extracted `web3-design-plugin` directory, run the following command.
 
 ```sh
 claude --plugin-dir ./web3-design-plugin
