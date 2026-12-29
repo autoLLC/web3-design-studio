@@ -1,4 +1,4 @@
-Web3 Design Studio 2.0.0
+Web3 Design Studio 2.0.1
 Project use and adaptation license
 
 You may install and use the original Web3 Design Studio material at no charge.
@@ -13,6 +13,6 @@ rights holder. Obtain separate permission before redistributing them.
 
 These terms cover only the original material in this release. Third-party
 material remains under its own licenses. Those licenses govern your rights
-to use, modify and redistribute that material. See NOTICES.md and the
+to use, modify and redistribute that material. See plugins/web3-design-plugin/NOTICES.md and the
 included third-party licenses. These terms do not restrict rights granted
 by those licenses or rights provided by applicable law.
