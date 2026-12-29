@@ -1,6 +1,6 @@
 [![Web3 Design Studio for ChatGPT, Codex and Claude](.github/studio.png)](https://web3-design-studio.vercel.app/)
 
-**Web3 Design Studio is a free plugin that teaches your AI how to design and test crypto apps.** Give it a screenshot to review, an idea to sketch out or a project to edit. It picks the relevant skills from a set of 20, so you can describe the job in your own words.
+**Web3 Design Studio is a free plugin that teaches your AI how to design and test crypto apps.** Give it a screenshot to review, an idea to sketch out or a project to edit. Describe the job in your own words. The agent picks the guides and tests it needs from 20 skills.
 
 ### [Choose your app and install →](https://web3-design-studio.vercel.app/)
 
@@ -8,7 +8,7 @@ Pick ChatGPT, Codex, Claude or Claude Code. You’ll see just the steps for that
 
 ## What does the plugin change?
 
-A rewards page says “Paid.” Your users want to know which transfers make up that total. Give the agent this request.
+A rewards page says “Paid.” Your users want to know which transfers make up that total. Try asking your agent the same question.
 
 > Design a rewards page for a phone. When I tap the total, show which transfers counted. What should I see if two records disagree?
 
@@ -27,6 +27,17 @@ With a screenshot, the agent can explain what to change and sketch the interacti
 - **Plan a launch video.** “Plan a ten-second demo that shows the product working with the sound off.”
 
 [Explore all 20 skills and copy a starter prompt](https://web3-design-studio.vercel.app/#skills)
+
+</details>
+
+<details>
+<summary><strong>How do agents use the studio?</strong></summary>
+
+Try the [ticket scanner](https://web3-design-studio.vercel.app/gatefold.html) to see how the same receipt rules apply outside crypto. Two gates can scan the same ticket, but it counts once.
+
+The [job map](plugins/web3-design-plugin/skills/web3-design-director/references/jobs.json) covers 36 common requests. For a chart, the agent checks how prices arrive, how a person can inspect an earlier reading and what happens when the feed stops. For a review, it reports issues without changing your code.
+
+[Agent guide](plugins/web3-design-plugin/skills/web3-design-director/references/operator.md) · [Worked examples](plugins/web3-design-plugin/skills/web3-design-director/references/cases.md) · [Run the tests](plugins/web3-design-plugin/skills/studio-evaluation/references/runner.md)
 
 </details>
 
