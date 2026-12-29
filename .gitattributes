@@ -1,2 +1,5 @@
 /plugins/** -text
 *.zip binary
+*.png binary
+/.github/*.md text eol=lf
+/README.md text eol=lf
