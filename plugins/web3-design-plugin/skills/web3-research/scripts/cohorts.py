@@ -8,7 +8,7 @@ import re
 import sys
 
 FIELDS = "network mint transaction path address elapsed_ms side status relationship amount_raw".split()
-FIXTURE = Path(__file__).resolve().parents[1] / "fixtures" / "buyers.csv"
+
 
 
 def require(ok, field):
@@ -76,7 +76,7 @@ def analyze(rows, end_ms, min_raw):
 
 def main():
     arg = argparse.ArgumentParser(description=__doc__)
-    arg.add_argument("file", nargs="?", type=Path, default=FIXTURE)
+    arg.add_argument("file", type=Path)
     arg.add_argument("--end-ms", type=int, required=True)
     arg.add_argument("--min-raw", type=int, default=1)
     options = arg.parse_args()
@@ -87,8 +87,6 @@ def main():
         print("Input unavailable or invalid. Check the schema and conflicts. " +
               type(exc).__name__, file=sys.stderr)
         return 2
-    if options.file.resolve() == FIXTURE.resolve():
-        result["label"] = "DEMO ONLY"
     print(json.dumps(result, indent=2))
     return 0 if result["state"] == "sample" else 3
 

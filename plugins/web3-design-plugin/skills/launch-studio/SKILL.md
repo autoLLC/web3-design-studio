@@ -1,9 +1,11 @@
 ---
 name: launch-studio
-description: "Prepare or resume a Web3 product or token launch, naming, social identity, website, teaser, reveal, X posts, media kit and preflight. Use a single stage for a narrow request. Keep publication, account changes, deployment, spending and signing outside this preparation workflow."
+description: "Design the visual identity, landing page, campaign art, media and copy for a Web3 launch. Keep publication separate."
 ---
 
 # Prepare one consistent release
+
+For a new website or full redesign, apply the [required website direction](../web3-design-director/SKILL.md) before using this specialty. For a focused request stay within that request.
 
 Start at the requested stage. A post request needs source checks and copy. It does not require a site rebuild. For a full launch, reuse the existing brief and record current decisions once using [the release worksheet](references/release.md). Preserve requested checkpoints. Distinguish a provisional idea, approved creative direction, verified state and authorization to act.
 
@@ -23,4 +25,4 @@ For stage selection, identity tests or late changes, use [the dependency and dir
 
 No mint means no address slot with a plausible fake, copy address, buy, chart or claim action dependent on it. No signed-off schedule means no countdown. No matching transfer means no payout claim. Show useful product evidence independently. Never infer approval from a saved past launch, old handoff, or access to tools.
 
-Run `python scripts/check_kit.py references/demo-kit.json` from this skill folder for a local consistency exercise. Read [the checker scope](references/release.md) before checking a real draft. Report ready assets, held material and the one strongest remaining blocker. Delivery ends with drafts and evidence. No publish, deployment, spending or wallet action is performed by this skill.
+For a draft supplied by the user, read [the checker scope](references/release.md). Return the requested draft assets, held claims and material gaps. A design request does not authorize posting, spending or signing.

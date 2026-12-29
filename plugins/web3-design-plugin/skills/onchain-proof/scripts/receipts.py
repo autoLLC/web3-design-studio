@@ -1,4 +1,4 @@
-"""Offline normalization exercise. No network, transaction decoding or signature checks."""
+"""Offline normalized batch aggregation. No network, transaction decoding or signature checks."""
 import json
 import re
 import sys
@@ -81,11 +81,10 @@ def summarize(batch):
 
 
 def main():
-    if len(sys.argv) > 2:
-        print("Usage: python -B scripts/receipts.py [batch.json]", file=sys.stderr)
+    if len(sys.argv) != 2:
+        print("Usage: python -B scripts/receipts.py batch.json", file=sys.stderr)
         return 2
-    src = (Path(sys.argv[1]) if len(sys.argv) == 2 else
-           Path(__file__).resolve().parents[1] / "fixtures" / "receipts.json")
+    src = Path(sys.argv[1])
     try:
         result = summarize(json.loads(src.read_text(encoding="utf-8"), object_pairs_hook=unique_keys))
     except (ValueError, OSError, RecursionError) as e:

@@ -70,21 +70,3 @@ Check the diagram with the two local validators above and inspect these properti
 ```
 
 `data-ranks` is the basis of every geometric check, so a series whose labels go missing stays in the verified set and the missing label is itself reported. `upstream-only verify-bump` covers the grid, the permutations, the segments, the dots, the focus pairing, the label bindings, label placement on both axes and the captions; `upstream-only test-verify-bump` proves each check in both polarities. The gutter x is read off the figure — every label sharing an end and a role must agree on one column — so a resized plot needs no constant changed here.
-
-## Examples
-
-- `assets/example-line.html` — minimal light
-- `assets/example-line-dark.html` — minimal dark
-- `assets/example-line-full.html` — full editorial
-- `assets/example-slopegraph.html` — slopegraph, minimal light
-- `assets/example-slopegraph-dark.html` — slopegraph, minimal dark
-- `assets/example-slopegraph-full.html` — slopegraph, full editorial
-- `assets/example-ridgeline.html` — ridgeline, minimal light
-- `assets/example-ridgeline-dark.html` — ridgeline, minimal dark
-- `assets/example-ridgeline-full.html` — ridgeline, full editorial
-- `assets/example-streamgraph.html` — streamgraph, minimal light
-- `assets/example-streamgraph-dark.html` — streamgraph, minimal dark
-- `assets/example-streamgraph-full.html` — streamgraph, full editorial
-- `assets/example-bump.html` — bump chart, minimal light
-- `assets/example-bump-dark.html` — bump chart, minimal dark
-- `assets/example-bump-full.html` — bump chart, full editorial

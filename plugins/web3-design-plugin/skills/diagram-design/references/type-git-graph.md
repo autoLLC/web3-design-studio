@@ -192,9 +192,3 @@ A minimal four-commit figure that passes:
 ## From Mermaid
 
 A `gitGraph` block imports through [import-mermaid.md](import-mermaid.md). The extractor replays commits onto these lanes and columns, keeps merge parents and tags, and marks `HIGHLIGHT` commits as focal candidates. Sources over 5 lanes or 16 commits are flagged there so the redraw splits them. Smaller histories are drawn as is; a one-lane history is ledgered as a timeline type choice, and one under 4 commits gets a fidelity-ledger note.
-
-## Examples
-
-- `assets/example-git-graph.html` — minimal light.
-- `assets/example-git-graph-dark.html` — minimal dark with the same topology.
-- `assets/example-git-graph-full.html` — full editorial with unchanged geometry.

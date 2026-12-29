@@ -5,8 +5,9 @@ description: "Create or review a product demo, short launch clip, explainer, mot
 
 # Show the action and its consequence
 
-At the final cut, remove navigation chrome, test labels for internal screens and references to gallery tabs. Preserve all required demo, quote or risk disclosures. Replace a direction such as “open screen five” with a specific action that exists at the destination. Check the smallest text at phone playback size.
+For a new website or full redesign, apply the [required website direction](../web3-design-director/SKILL.md) before using this specialty. For a focused request stay within that request.
 
+At the final cut, remove navigation chrome, test labels for internal screens and references to gallery tabs. Preserve all required demo, quote or risk disclosures. Replace a direction such as “open screen five” with a specific action that exists at the destination. Check the smallest text at phone playback size.
 
 Select one edit plan from [formats and cuts](references/cuts.md). Preserve the requested duration, placement, format, source media and approvals. Produce the actual requested artifact when capable. Distinguish a shot plan, an editable timeline, a render and a verified final file.
 

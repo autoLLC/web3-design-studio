@@ -26,7 +26,7 @@ Each row is a `<g data-trace-row="REQ-ID" data-trace-source="source reference">`
 - one `satisfies` relationship from design to requirement, or an explicit missing relationship;
 - one `verifies` relationship from test to requirement, or an explicit missing relationship.
 
-Relationships use `data-trace-rel`, `data-trace-from`, and `data-trace-to`. A missing relationship uses `data-trace-missing="true"` and `data-trace-to` with no `data-trace-from`. The row ID and printed ID must agree. Every endpoint must be an authored ID in the same SVG. An ID is not evidence that the relationship is true; the source reference and visible label are still required. `upstream-only verify-requirement-traceability` checks the structural contract for the shipped examples.
+Relationships use `data-trace-rel`, `data-trace-from`, and `data-trace-to`. A missing relationship uses `data-trace-missing="true"` and `data-trace-to` with no `data-trace-from`. The row ID and printed ID must agree. Every endpoint must be an authored ID in the same SVG. An ID is not evidence that the relationship is true; the source reference and visible label are still required. `upstream-only verify-requirement-traceability` checks the structural contract for the upstream reference.
 
 ## Complexity budget
 
@@ -39,9 +39,3 @@ Relationships use `data-trace-rel`, `data-trace-from`, and `data-trace-to`. A mi
 - A green status that hides a missing test ID or source reference.
 - Repeating one test across requirements without checking that it actually verifies each requirement.
 - Treating an illustrative specimen as evidence of a real system's compliance.
-
-## Examples
-
-- `assets/example-requirement-traceability.html` — minimal light, illustrative account-access requirements.
-- `assets/example-requirement-traceability-dark.html` — the same illustrative trace on the dark skin.
-- `assets/example-requirement-traceability-full.html` — full editorial page with reading notes.

@@ -68,10 +68,4 @@ Endpoint positions round to the nearest integer pixel and never snap to the 4px 
 - **Zero bridges are dropped, never drawn.** A zero-height bar is invisible ink that still occupies a column; state it in prose or the source line instead.
 - **A degenerate start (zero or negative total) is a named failure,** not a silently rescaled chart — the scale is derived from the start anchor.
 
-These rules are executable: `upstream-only verify-waterfall` reads each bar's declaration, recomputes the running totals, refits the shared scale from the start anchor, and fails on any conservation, geometry, carry, label, or sign-treatment drift. `upstream-only test-verify-waterfall` proves both polarities — the shipped examples pass, and each mutation class above fails with a named finding.
-
-## Examples
-
-- `assets/example-waterfall.html` — minimal light
-- `assets/example-waterfall-dark.html` — minimal dark
-- `assets/example-waterfall-full.html` — full editorial
+These rules are executable: `upstream-only verify-waterfall` reads each bar's declaration, recomputes the running totals, refits the shared scale from the start anchor, and fails on any conservation, geometry, carry, label, or sign-treatment drift. `upstream-only test-verify-waterfall` proves both polarities — the upstream reference pass, and each mutation class above fails with a named finding.

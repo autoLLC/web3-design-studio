@@ -2,12 +2,6 @@
 
 Follow one field from browser or model input to its final sink. Mark the actor permitted to use it, the resource it identifies, where authorization happens, the amount of work allowed, and what could become visible in a different session. Prioritize data that crosses a trust boundary. A purely local static page generally needs no new proxy or identity layer.
 
-## One worked route
-
-A signed-in user asks an assistant to compare two public receipts with their private notes. The client proposes receipt IDs and a requested time range. The server derives the permitted workspace and principal independently. Parse the request against a closed schema. Constrain the number of receipts, date span, page size, query cost and downstream calls. Reject ambiguous units and duplicate resource IDs or explicitly coalesce them. Recheck membership at retrieval and at export. Parameterize database values and select sort fields from an explicit mapping. Include permission scope in cursors and cache keys. Treat a shareable receipt URL and a private comparison as separate documents.
-
-Validate browser requests using the framework's maintained session and forgery defenses. Preserve secure cookie settings and intended origins. A cross-origin read policy cannot supply resource authorization. Requests from a queue, mobile shell or tool still require an independently validated actor or constrained service identity. On revocation, end affected streams, invalidate pending jobs and block downloads of previously generated private exports. Test after role change using an already open view.
-
 ## Keep imported content inert
 
 1. Define an adapter per source. Resolve network and provider from trusted configuration. Never send a provider credential to a destination chosen by a document. If product requirements genuinely demand remote imports, use existing controlled outbound infrastructure with destination and redirect enforcement, size and time limits, approved media formats and isolation from private services. Otherwise accept an uploaded local fixture.

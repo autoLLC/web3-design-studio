@@ -78,5 +78,5 @@ if __name__=='__main__':
         print(json.dumps({'issues':issues,'scope':'local consistency only'}))
         raise SystemExit(int(bool(issues)))
     except (TypeError,OSError,ValueError,KeyError,AttributeError):
-        print('Invalid draft. See references/demo-kit.json.',file=sys.stderr)
+        print('Invalid draft. See references/release.md.',file=sys.stderr)
         raise SystemExit(2)

@@ -18,5 +18,3 @@ For a legacy integration, start by converting a read response into a neutral obj
 ## Roll out and back
 
 Replace one path at a time. Keep a compatible read adapter available while comparing results with the same commitment and slot. Unequal slots can explain a balance difference. Compare historical data at an equivalent boundary before treating it as a codec defect. A read rollback must preserve pending operation IDs and continue watching their original format. A decode failure is never justification for sending again.
-
-The offline example in [lifecycle tests](../scripts/test_lifecycle.py) exercises generation guards and recovery policy only. Real adapter parity requires the application's locked dependencies, verified schema and an isolated runtime.

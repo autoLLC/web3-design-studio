@@ -22,21 +22,4 @@ Choose the first reading when the visible discrepancy is decisive. Preserve the 
 
 ## Use terms to change decisions
 
-For explicit Reframe, rank terms by the cost of misunderstanding them. The candidate list below concerns one chart problem. Replace it for other jobs. For each selected term, open a relevant example and give a working link to the exact behavior or source. State when only static documentation was available. Keep an example unverified if the link cannot be opened. Never invent a citation.
-
-| Candidate term | What it means here | A concrete request |
-|---|---|---|
-| Linked selection | Several views refer to one observation | Drive the header and cursor from the same sample ID |
-| Temporal alignment | A time label belongs to the event displayed | Show the observation time, distinct from the request completion time |
-| Hit testing | Physical input resolves to an item | Tap near the last point and confirm the nearest valid sample |
-| Missing data | No accepted observation exists for an interval | Interrupt the path rather than inventing a zero |
-| Data freshness | A reading has an age relative to a stated limit | Expose the delay beside the retained value |
-| Input parity | Different devices can reach the same state | Verify keyboard, mouse and touch selection |
-| Focus restoration | Interaction can resume where it began | Return focus to the invoking control when evidence closes |
-| Tabular figures | Digits use stable widths | Prevent a changing price from pushing the timestamp sideways |
-| Progressive disclosure | Detail appears when someone asks | Expose exact sample data without burying the primary result |
-| Interruption | An active action can be reversed or abandoned | Release the selection cleanly during a refresh |
-
-Information visualization helps choose encodings and sample relationships. It cannot establish the validity of the source. Interaction design explains selection and interruption but cannot prove processing order. Data engineering can establish event ordering without telling you whether anyone noticed the changed time. Combine the useful test from each discipline and omit unrelated terms.
-
-Before rewriting, identify what the draft left out. In this case the missing pieces are the selected value’s owner, timeout policy, allowed files, interruption and the condition for returning to latest. The final prompt should make each consequential choice executable by someone who has never seen the conversation.
+Use professional terms where they disambiguate a choice. Connect each term to an observed property and a test. Identify the highest-cost omission, the raw evidence and one result that would disprove the direction. Preserve approvals, exclusions and stopping conditions in the rewritten brief.

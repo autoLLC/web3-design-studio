@@ -28,7 +28,7 @@ Preserve the difference between committed, accrued, collected, forwarded, net re
 
 ## Local consistency helper
 
-Use Python 3.10+ with the standard library. Start with [a fictional draft](demo-kit.json). The [checker](../scripts/check_kit.py) reads a draft JSON file, prints issue labels and never contacts a service. From this skill directory run `python scripts/check_kit.py ../private/draft.json` with your actual private draft path.
+Use Python 3.10+ with the standard library. Supply a private path to a draft kit in JSON. The [checker](../scripts/check_kit.py) reads a draft JSON file, prints issue labels and never contacts a service. From this skill directory run `python scripts/check_kit.py ../private/draft.json` with your actual private draft path.
 
 - `demo` requires a standalone demo label in both main post and alt text. For example, use “DEMO ONLY” or “[demo]” before the description. Words such as “democracy” and URLs ending in /demo do not count. `prelaunch` and `product` support a token prelaunch and a standalone product. All three states keep mint and reply null. The reply field is dedicated to an address reply.
 - `live` is reserved for token releases. It also needs network, mint, independentMintCheck, checkedAtUtc in YYYY-MM-DDTHH:MM:SSZ format, source and a separate reply containing the network and complete address once. Supported shapes are a common base58 form and 20-byte hex. Shape can never establish validity, ownership or safety.

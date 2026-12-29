@@ -2,7 +2,10 @@
 name: component-curation
 description: "Choose, evaluate or adapt components for a Web3 app, agent interface, trading terminal or dashboard. Covers UI libraries, controls, charts, timelines, data adapters and the choice between reuse and a custom build."
 ---
+
 # Start from a task and a data contract
+
+For a new website or full redesign, apply the [required website direction](../web3-design-director/SKILL.md) before using this specialty. For a focused request stay within that request.
 
 Write what must change when someone interacts. Identify the existing stack, design tokens, rendering model, localization, data source and browser support. Search installed components first. A component with the right appearance but the wrong interaction model is a poor match.
 
@@ -14,4 +17,4 @@ Write what must change when someone interacts. Identify the existing stack, desi
 
 If asked for curation only, return the chosen component, reason, alternatives rejected, source, rights status, adapter and test plan. If asked to implement, show its real import or local file, a rendered state, an exercised action and any remaining limitation. Never promise that a reference gallery, account or paid block comes with this plugin.
 
-For ambiguous controls, competing kits or searchable recipient selection, use [the control selection tree and adoption exercise](references/system.md).
+For ambiguous controls, competing kits or searchable recipient selection, use [the selection guide](references/system.md).

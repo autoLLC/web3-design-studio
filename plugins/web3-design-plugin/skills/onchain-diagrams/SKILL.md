@@ -5,11 +5,13 @@ description: "Explain a Web3 mechanism, fee split, swap, payout, staking cycle, 
 
 # Draw the claim, then the picture
 
+For a new website or full redesign, apply the [required website direction](../web3-design-director/SKILL.md) before using this specialty. For a focused request stay within that request.
+
 Ask what one question the graphic must answer. An explanation of a proposed policy should be labeled as proposed. An account of funds received needs verified evidence. Preserve the user's approved terminology and scope. A diagram requires no wallet.
 
 ## Decision table
 
-When an apparently complete source event masks an unresolved destination, use [the bridge state machine](references/bridge-case.md) for guards, intervention and an accessible static alternative.
+For bridges, separate the source transfer, relay and destination settlement. Show unknown observation, retry and failure paths. A completed source step cannot stand in for destination arrival.
 
 | Question | Form | Critical distinction |
 |---|---|---|
@@ -26,4 +28,4 @@ When an apparently complete source event masks an unresolved destination, use [t
 4. Add a short text summary, exact values or an ordered transcript, source links and as-of time where applicable. Keep examples visibly fictional. Use a single-column alternate layout where narrow labels would collide. For animated diagrams, show the full information at rest and under reduced motion. A reveal may explain order but cannot imply settlement.
 5. Compare the final export with source records. Check labels, endpoints, branch conditions, conserved amounts, rounding, contrast, focus and reading order on narrow and wide screens. Include any unverified assumption in the caption.
 
-Open the [standalone allocation example](assets/allocation.html) to see a proportional ledger with an accessible alternative and an explicit withholding deduction. It uses fictional units and no network requests.
+Provide a textual equivalent for each quantitative diagram. Reconcile the exact units before encoding width.

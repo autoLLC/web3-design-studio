@@ -4,8 +4,6 @@
 
 Write two starts privately. The first describes the action a viewer can perform. The second leads with the most surprising verified implication. Mute the edit and cover every caption after the opening. Choose the line that still makes sense. A surprising statistic that needs an unshown denominator, a different time window or a second transaction rarely wins.
 
-For a fictional organizer, suppose selecting a duplicated contribution exposes its origin. The line “Open a duplicate and see where it came from” can work with a single interaction. “We eliminated duplicate payouts” would require evidence of a payment system and a measured effect. The example proves neither. Preserve the useful detail even when the bigger claim disappears.
-
 Make one first line legible independently of any reply. Keep the verb concrete. Give the subject enough context that a stranger understands the image without knowing the creator. Remove abstract adjectives before removing qualifiers. If the account is independent, avoid a first-person claim on behalf of a developer or recipient. Verify whether someone authored the underlying work, authorized the campaign, receives fees or merely appeared in a public reference. No role inherits the others.
 
 ## Decide how many assets earn their place
@@ -20,32 +18,6 @@ Use only the requested pieces. Timing depends on verified availability. When a c
 | Provide timing | Dated still with zone and verified destination | Can plan a return | Timing is speculative or encourages artificial pressure |
 | Explain availability | Anchor post, media and separate verified reply if applicable | Knows exactly what is available and where | The destination is broken, access is gated without disclosure or identity conflicts |
 | Follow up | Newly verified record, correction or use case | Learns something that changed | Nothing changed since the preceding post |
-
-## Worked sequence for a synthetic quote inspector
-
-The app is an offline teaching example. Its synthetic quote keeps an original timestamp while the exercise clock advances. A two-minute freshness rule marks a reading stale after eight minutes. No real market, settlement, launch date or token is being promoted.
-
-**Question draft**
-
-> The price stayed the same. Did the quote expire?
->
-> A short demo of a stalled feed.
-
-Use the timestamp beside the unchanged value. Hold the fictional-data label through the loop. Keep the ending static if the clock would need to run backwards.
-
-**Demonstration draft**
-
-> Switch the demo feed to Stale.
->
-> The last price stays visible. The timestamp tells you why it’s too old to use.
-
-The opening shows the actual state switch. Then show the timestamp and age simultaneously. Put the strongest evidence in the poster. Alt text can say “A fictional quote stays visible while its age changes to eight minutes and a stale warning appears.” Verify that the warning really appears in the exported crop.
-
-**Fallback draft**
-
-> In this offline example, a quote can keep its value after the feed stops. Check the time beside the price.
-
-No address reply belongs to this exercise. Keep its internal review state out of the copy. If an independent reader later asks why a stale value is retained, a follow-up can show the comparison with the unavailable state. A second post repeating the same timestamp adds little.
 
 ## Intervene before release
 

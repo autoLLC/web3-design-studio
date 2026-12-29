@@ -26,12 +26,3 @@ Assign one active writer per path including shared contracts, generated files, d
 | Visual review | Compare matching frames and working motion to brief | Largest mismatch with route and size |
 | Evidence review | Recalculate one claim from raw input | Amount, status and destination, or named uncertainty |
 | Integration | Resolve failures, repeat affected checks and inspect the final diff | Local delivery and rollback note |
-
-## Worked example. Switching batches during a delay
-
-The visitor opens a total, picks B before A responds, then goes back. The list must stay on B when A arrives. The API returns a stable batch key and a base-unit decimal string. A stable route key restores selection, filter, scroll and focus. The signed-out path remains usable.
-
-1. Write a failing test. Delay A. Load B. Deliver A. Expect no value from A on B. Return B with zero qualifying rows and show an actual zero with an explanation.
-2. Delay the refresh of B. Keep its last value visibly stale after failure. Select C and fail the first load. Show unavailable with a retry. Never carry B's amount into C.
-3. Repeat with a large amount that would round in floating point. Assert exact raw values before formatting. Check the visibly rendered digits and accessible text separately.
-4. Confirm the same sequence on the production preview. Save private evidence under the project's normal test-output path, outside public assets.

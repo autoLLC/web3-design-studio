@@ -74,9 +74,3 @@ The file has exactly one `<svg data-diagram="sbgn">`. Process squares are 32×32
 - Colour as the only distinction between consumption and modulation — the markers must differ, because greyscale still has to tell them apart.
 - Importing SBML or SBGN-ML in this skill — author from the prompt; an extractor is a later, separate surface.
 - Flattening the compartment into a caption (`all of this is cytosol`) — the compartment is a glyph.
-
-## Examples
-
-- `assets/example-sbgn.html` — Bruno carotenoid cleavage, minimal light
-- `assets/example-sbgn-dark.html` — identical IDs, topology, and coordinates, dark
-- `assets/example-sbgn-full.html` — full editorial treatment of the same map

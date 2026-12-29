@@ -23,18 +23,6 @@ Try the existing primitive first. Compare a candidate with the same content, lon
 
 Define roles for canvas, raised surface, divider, foreground, secondary text, selection, focus, warning, error and success. Map colors to those roles once at the kit boundary. Check both appearance modes and forced colors. Use the existing icon family, consistent optical size and paired text where the icon could imply multiple actions. Never rely on hue to differentiate “currently selected” from “can submit.”
 
-## Worked adoption, searchable recipient picker
-
-**Request.** “Make the address field feel like this sleek dropdown.” A screenshot shows a rounded detached panel. The product permits searching saved recipients and entering a full new address. A standard select would discard the new-address path. A generic menu would turn typing into command navigation.
-
-**Design.** Keep a labeled input with pasted text preserved and optional suggestions. Use a tested combobox if available. Persist the selected recipient's full network and address separately from the search query. Any text edit invalidates that selection. A saved label and avatar are hints. Show the full address and network before authorization. If no adequate primitive exists, let the user type directly and open a separate searchable list of ordinary buttons.
-
-**Async behavior.** Each response must belong to the current account, network and search revision. Represent “loading,” “no saved matches” and “could not load saved recipients” separately. Avoid sending address book data to analytics or unapproved search services. Highlighting the first result must never silently authorize or select it. Pressing Enter during text composition should not submit the form.
-
-**Keyboard.** With a combobox keep DOM focus on the input while navigating options. Make the active option visible and name it programmatically. Escape dismisses suggestions without committing. Tab proceeds predictably. Avoid interactive descendants inside an option. Present separate actions, such as inspecting an address, outside the option list.
-
-**Touch.** Place the popup inside the appropriate dialog or overlay scope. Test scrolling the list while the software keyboard is open and tapping the final option. A blur handler that unmounts the popup before click loses the selection. Delegate focus and outside interaction to a tested primitive or explicitly distinguish movement within the composite control from leaving it. Keep a manual paste path.
-
 ## Regression matrix
 
 - Type A then AB. Deliver AB first, then A. Only AB may be selected. Switch network while the list is open and verify the active option clears.

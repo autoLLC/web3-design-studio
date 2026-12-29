@@ -140,9 +140,3 @@ these bound SVG fields and the truth of input estimates are not certified.
 - Calendar dates derived from elapsed durations without actual calendar rules.
 - A pseudo-time axis, proportional task-box widths or more data than the budget.
 - Confusing total float with free float or a positive-duration task with a milestone.
-
-## Examples
-
-- `assets/example-schedule-network.html` — minimal light; finish 9 days, C float 1.
-- `assets/example-schedule-network-dark.html` — the same task graph on dark paper.
-- `assets/example-schedule-network-full.html` — the same graph with reading notes.

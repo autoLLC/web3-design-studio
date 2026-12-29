@@ -8,9 +8,13 @@ JOBS = json.loads((HERE/'references/jobs.json').read_text(encoding='utf8'))
 NAMES = sorted({x for j in JOBS.values() for x in j['read']})
 ALIASES = {'receipt':'rewards','receipts':'rewards','payout':'proof','payouts':'proof','dashboard':'terminal',
            'ohlc':'chart','candlestick':'chart','panelui':'library','dapp':'full-stack','fullstack':'full-stack',
-           'logo':'brand','icon':'brand','audit-ui':'audit','redesign':'cleanup','landing':'site','website':'site',
+           'logo':'brand','icon':'brand','audit-ui':'audit','redesign':'site','landing':'site','website':'site',
            'readme':'docs','video':'film','trailer':'film','onchain':'proof','sharpen':'rewrite','reframe':'rewrite',
-           'portfolio':'wallet','withdraw':'vault','approval':'agent-permission','launch':'campaign','demo':'trial'}
+           'portfolio':'wallet','withdraw':'vault','approval':'agent-permission','launch':'site','compare':'trial',
+           'collection':'site','nft':'site','nft-site':'site','nft-website':'site','collection-site':'site',
+           'landing-page':'site','web3-site':'site','token-site':'site','homepage':'site','launch-site':'site',
+           'token-website':'site','launch-website':'site','immersive':'scene','story':'scene','world':'scene',
+           'scroll':'scene','scroll-story':'scene','art-direction':'brand','interactive':'scene','experience':'scene'}
 def normalize(key):
     key='-'.join(clean(key))
     return ALIASES.get(key,key)
@@ -66,7 +70,7 @@ def route(key,mode):
     return {'job':key,'mode':mode,'boundary':MODE[mode],'task':item['task'],
             'open_in_order':[f for f in files if (ROOT/f).is_file()],
             'missing':[f for f in files if not (ROOT/f).is_file()],
-            'first':item['first'],'target':item['deliver'] if mode=='build' else 'Use the following as the target for this bounded exercise. '+item['deliver'],
+            'first':item['first'],'target':item['deliver'] if mode=='build' else 'Within the requested scope, assess this target. '+item['deliver'],
             'challenge':item['challenge'],'report':'Report evidence observed, limits and unresolved decisions. Directions do not confer authority.'}
 
 def check():

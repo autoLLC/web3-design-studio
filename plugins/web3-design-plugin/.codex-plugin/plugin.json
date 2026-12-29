@@ -1,18 +1,18 @@
 {
   "name": "web3-design-plugin",
-  "version": "2.1.0",
-  "description": "Design and build Web3 sites, wallets, dashboards, identity systems, motion and launch media. Check interaction quality and verify on-chain claims.",
+  "version": "2.2.0",
+  "description": "Design Web3 websites, brands and interfaces with original art direction, responsive layouts and motion.",
   "author": {
     "name": "Web3 Design Studio"
   },
   "keywords": [
     "web3",
     "design",
-    "solana",
-    "wallet",
+    "websites",
+    "art-direction",
+    "typography",
     "motion",
-    "accessibility",
-    "diagrams",
+    "branding",
     "panelui",
     "ux"
   ],
@@ -21,8 +21,8 @@
     "displayName": "Web3 Design Studio",
     "developerName": "Web3 Design Studio",
     "category": "Developer Tools",
-    "shortDescription": "Design and build Web3 products",
-    "longDescription": "From a rough sketch or a reference, develop a distinctive identity, build an accessible site or dapp, and trace its financial claims to evidence. Thirty-six task routes connect twenty skills covering creative direction, responsive implementation, React components, Solana transaction UX, diagrams, motion, launch copy and product films. Includes offline examples and optional local checks. Ask for a critique, a focused fix, a full build or a prompt rewrite. Actual rendering, live data and independent review depend on host capabilities. The package provides no wallet access or publishing service.",
+    "shortDescription": "Design Web3 websites",
+    "longDescription": "Design Web3 websites, visual identities and product interfaces. The studio directs composition, original artwork, typography, motion and mobile layouts from a brief, reference or existing project. It can also refine a specific detail or review a design. Building and previewing a working site depends on the tools available in your app.",
     "defaultPrompt": "Apply the Web3 design director to my project.",
     "capabilities": [],
     "logo": "./assets/logo.png",

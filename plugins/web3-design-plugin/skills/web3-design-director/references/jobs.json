@@ -80,15 +80,16 @@
     "challenge": "Block animation and media. Check the joke and action still work without a token address."
   },
   "site": {
-    "task": "Build a responsive product site",
+    "task": "Design and build an original Web3 site or collection launch",
     "read": [
       "creative-sections",
       "web3-site-build",
+      "motion-direction",
       "design-finish-gate"
     ],
-    "first": "Prove one visitor path with the real content and failure response before expanding sections.",
-    "deliver": "A working page linked to the actual action with a phone layout and failure recovery.",
-    "challenge": "Cold-load on a short phone with a failed asset, then go back. Verify no inaccessible first action."
+    "first": "Choose the subject, viewpoint and visitor action before the page structure. Compare two compositions privately if the direction is open.",
+    "deliver": "A working, recognizable experience with responsive art direction, deliberate typography and a consequence tied to the subject.",
+    "challenge": "Hide the name and watch the opening, interaction and ending on a short phone. Reject interchangeable artwork, slide swapping as the sole event or a lost primary action."
   },
   "launchpad": {
     "task": "Build a launchpad creation flow",
@@ -135,7 +136,7 @@
     "challenge": "Try withdrawing the full visible available value with a separate fee. Verify that negative balances cannot appear."
   },
   "mint": {
-    "task": "Build an NFT or collectible mint flow",
+    "task": "Design a requested mint transaction interface. For a collection website choose site.",
     "read": [
       "web3-product-ux",
       "solana-engineering",
@@ -199,15 +200,16 @@
     "challenge": "Reverse at 30%, press again quickly, then enable reduced motion while open. Focus and state must agree."
   },
   "scene": {
-    "task": "Direct a spatial or scroll-led scene",
+    "task": "Create a continuous interactive world or scroll story",
     "read": [
       "creative-sections",
       "motion-direction",
-      "reference-mapping"
+      "web3-site-build",
+      "design-finish-gate"
     ],
-    "first": "Sketch camera, subject and text at three progress positions. Identify the static reading order.",
-    "deliver": "A reversible sequence with a reachable action and still fallback.",
-    "challenge": "Start mid-page, resize, reverse direction and deny WebGL. Preserve access and avoid a blank frame."
+    "first": "Block the arrival, the change of scale and the ending around one trackable landmark. Establish what the visitor can change.",
+    "deliver": "A responsive scene with reversible travel, a meaningful resolution and direct access when motion is reduced.",
+    "challenge": "Reverse halfway through, reload mid-scene, resize and disable the renderer. Look for jumps, text collisions, lost position or a missing action."
   },
   "full-stack": {
     "task": "Build from UI through persistence",
@@ -300,7 +302,7 @@
       "anti-ai-design",
       "reference-mapping"
     ],
-    "first": "Record the protected layout, behavior, tokens and copy. Find one repeated visual treatment with no meaning.",
+    "first": "Preserve the approved design and inspect the failing view. Identify whether the problem is the art, composition, hierarchy or behavior. Only a requested redesign changes the concept.",
     "deliver": "A constrained correction with equivalent before and after views.",
     "challenge": "Compare an unaffected state and a failure state. A visual improvement cannot hide warning copy or change the data contract."
   },
@@ -312,7 +314,7 @@
       "design-finish-gate"
     ],
     "first": "Separate the user who wants to install from the contributor who wants to read source.",
-    "deliver": "One concrete outcome, one install path per client and an example with visible success.",
+    "deliver": "Explain the product, how to open it and the first action in the fewest useful steps.",
     "challenge": "Test with no credentials. Follow only public links in both themes and install from a clean profile."
   },
   "release": {
@@ -368,12 +370,13 @@
     "challenge": "Switch from prelaunch to an unverified deployment. Check every action, header and social artifact for stale identity."
   },
   "trial": {
-    "task": "Test the studio or compare outputs",
+    "task": "Compare actual design directions",
     "read": [
-      "studio-evaluation"
+      "studio-evaluation",
+      "design-finish-gate"
     ],
-    "first": "Freeze the prompt, fixture, candidate budgets, exclusions and independent scoring before work begins.",
-    "deliver": "Blinded evidence, failures and caveats separated from visual preference.",
-    "challenge": "Change one fixture value after generation. Fail hardcoded screens even if the screenshot is attractive."
+    "first": "Use matched real views, content and timing. Hide authorship where possible.",
+    "deliver": "A specific visual decision supported by the actual work and its limits.",
+    "challenge": "Check the phone crop and the interaction in motion before choosing."
   }
 }

@@ -96,10 +96,4 @@ No `transform`, geometry `style`, or `<style>` rules that move marks.
 - **The visibility line is checkable.** It spans the plot, sits in the frontstage/backstage gap, and its stroke clears 3:1 against paper.
 - **Printed text matches `data-name`.** A cell that draws "Retry payment" and declares another action is two stories.
 
-These rules are executable: `upstream-only verify-service-blueprint` reads the declarations and fails on layer order, visibility, grid, census, focal, budget, printed-label, contrast, or CSS-moved marks. `upstream-only test-verify-service-blueprint` proves both polarities — the shipped examples pass, and each mutation class above fails with a named finding.
-
-## Examples
-
-- `assets/example-service-blueprint.html` — minimal light. *Trial to paid — what the customer never sees*, 5 stages, focal backstage `dunning-job timeout` under "Hit the limit".
-- `assets/example-service-blueprint-dark.html` — minimal dark, same data.
-- `assets/example-service-blueprint-full.html` — full editorial: container framing + 3 varied-width summary cards + footer.
+These rules are executable: `upstream-only verify-service-blueprint` reads the declarations and fails on layer order, visibility, grid, census, focal, budget, printed-label, contrast, or CSS-moved marks. `upstream-only test-verify-service-blueprint` proves both polarities — the upstream reference pass, and each mutation class above fails with a named finding.

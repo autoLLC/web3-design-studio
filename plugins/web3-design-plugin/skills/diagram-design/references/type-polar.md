@@ -128,9 +128,3 @@ The minimal examples use the full 1000×520 canvas. The full-editorial example p
 - Truncated scales whose minimum is not zero.
 - Categories sorted by value instead of retaining their meaningful circular order.
 - Treating a missing value as zero.
-
-## Examples
-
-- `assets/example-polar.html` — minimal light.
-- `assets/example-polar-dark.html` — minimal dark with the same dataset and geometry.
-- `assets/example-polar-full.html` — full editorial with three unequal summary cards and unchanged chart geometry.

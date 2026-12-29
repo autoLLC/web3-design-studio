@@ -4,8 +4,6 @@
 
 Record opening funds and verified inflows. Deduct expenses and transfers exactly once. Account for ending balances. In a Sankey, link widths represent the same number of base units per pixel throughout. If a small stream is hard to see, give it a callout or detail table instead of an inaccurate minimum width. Show residual rounding as its own destination.
 
-Example in fictional units. Available 120 = sent 90 + operating costs 5 + carry 25. Sent 90 = net to recipients 88 + withheld 2. The equivalent final breakdown is 88 + 2 + 5 + 25. Never display 120 plus the 90 intermediate transfer as total activity. See the [worked illustration](../assets/allocation.html).
-
 Use a separate diagram for conversion. A swap of asset A for asset B breaks the single-asset scale. End the first flow at the exchange and start the next at the confirmed receipt. Label quantities, quote time, costs and actual outcome independently. A later burn requires separate evidence.
 
 ## A wallet sequence

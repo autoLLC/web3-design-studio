@@ -20,7 +20,3 @@ Borrow a decision only when it fits the task. Public product examples can change
 | AI agents | Show goal, proposed action, tool, scope, cost ceiling and a reversible preview. Require explicit permission for consequential effects. | A transcript or simulated run passes as execution. |
 | On-chain game | Make a rules demo playable before asking for a wallet. Separate tutorial state, committed inputs and final outcomes. | A reveal runs before the result exists or financial risk is hidden. |
 | Charity and public evidence | Let the reader follow a specific amount into a named destination with evidence and unresolved steps. | Money sent to an intermediary is labeled received by the beneficiary. |
-
-## Example direction
-
-A settlement report can look like a physical tally slip. Use sequential numerals on a consistent baseline, the period as the page title and one expandable tear line. Below it, a narrow list explains which records count. At narrow widths keep the full unit and reason visible and move long identifiers into a focusable detail. The reveal must work without movement. Reusing that treatment for a game or an NFT gallery needs a new rationale.

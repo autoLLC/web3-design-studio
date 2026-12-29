@@ -2,10 +2,6 @@
 
 **Brief template.** Subject doing [specific action]. Persistent cue [shape, expression or material]. Camera [height, lens feel, distance, crop]. Key light [direction, size], surface [roughness, contact shadow], palette [roles]. Keep [region] quiet for live text. Exclude [unapproved marks, invented amounts, lettering baked into the background]. Deliver [source, formats, ratios]. Specify how to preserve a chosen original in an edit.
 
-## Example compositions
-
-An original studio for archived voting proposals could use a stack of translucent voting slips. The top corner is visibly folded, revealing the previous decision. Desktop places the fold at the edge of the voting-history control. Portrait places it below the headline with the actual proposal title and status visible. A second composition replaces the scene with a typeset index and a persistent folded margin beside the selected row. The index wins for frequent comparison. The physical scene earns its space if visitors first need to understand that older decisions remain inspectable.
-
 ## Direction changes by medium
 
 | Surface | Decide | Inspect |

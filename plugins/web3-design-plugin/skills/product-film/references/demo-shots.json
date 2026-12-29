@@ -1,9 +1,0 @@
-{
-  "fps": 30,
-  "shots": [
-    {"start": 0, "stop": 60, "text": "Two entries?", "hold": 56, "visual": "DEMO stays visible on the ruled paper. One detail opens beneath the number."},
-    {"start": 60, "stop": 150, "text": "Open the batch", "hold": 72, "visual": "On the shared seam a pointer opens the two simulated rows."},
-    {"start": 150, "stop": 219, "text": "One duplicate", "hold": 56, "visual": "Highlight matching identifiers. Keep one row excluded and the sum stationary."},
-    {"start": 219, "stop": 300, "text": "Inspect the demo", "hold": 78, "visual": "Hold the original paper fold and demo label beside the action."}
-  ]
-}

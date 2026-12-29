@@ -9,7 +9,7 @@ Read the [frontend guide](https://solana.com/docs/frontend), the project's locke
 - Resolve the cluster from trusted configuration. For balances use [getTokenAccountsByOwner](https://solana.com/docs/rpc/http/gettokenaccountsbyowner) with the appropriate mint or program filter and validate returned accounts. An owner can have multiple token accounts. Validate the actual token program, mint, authority, decimals, delegate, frozen status and relevant extensions before deriving a spendable total.
 - Preserve integers through parsing, transport and storage. A JSON number decoded as an unsafe JavaScript number cannot be repaired by converting it afterward. Use a lossless decoder or string fields, integer math and decimal strings at the JSON boundary. For six decimals, input 0.000123 means 123 raw units. Reject excess precision, negative values and ambiguous separators before review. Document rounding and residual handling.
 
-## Example view model
+## Typed view model
 
 ```ts
 type Selection = {

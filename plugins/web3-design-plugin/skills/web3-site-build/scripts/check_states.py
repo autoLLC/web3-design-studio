@@ -63,5 +63,5 @@ if __name__=='__main__':
         print(json.dumps(result))
         raise SystemExit(int(bool(result['mismatches'])))
     except (KeyError,ValueError,OSError,TypeError,AttributeError):
-        print('Expected a valid synthetic JSON trace. See references/demo-trace.json.',file=sys.stderr)
+        print('Expected a valid synthetic JSON trace. See references/trace.md.',file=sys.stderr)
         raise SystemExit(2)

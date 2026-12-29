@@ -24,7 +24,3 @@ Use exact selectors. The primary is required. Optional rail and rows capture the
 ## Motion comparison
 
 For source and candidate log frame rate, first input frame, first visible change, maximum travel, first settled frame, reversal and return. Duration in seconds equals the frame difference divided by frames per second for constant-rate media. For variable rates use presentation timestamps. Mark gaps caused by editing or dropped frames. A clip recorded at half speed cannot establish input latency. Always replay the delivered candidate at intended speed.
-
-## Worked constraint
-
-“Just take the chart” includes the interval change, point inspection and axis behavior. Keep the project's own navigation, background, fonts and data source. On narrow screens put the active value above the chart, keep the interval accessible by touch and offer a text table. Test no data, stale ticks, fast interval switches and keyboard selection. Compare the surrounding page before and after. If only a screenshot was supplied, label these interactions as proposals.

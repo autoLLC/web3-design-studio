@@ -22,8 +22,6 @@
 
 **Phone.** Keep browser zoom enabled. Check 16 px form text as a starting point for unwanted focus zoom. Reserve space for safe insets on fixed controls. Where appropriate use dynamic viewport height for shells and small viewport height for first-view artwork. Keep native page scrolling. Gate hover-only decoration by actual pointer capability. Make interactive targets generous, around 44 CSS pixels where practical. Do not suppress selection on a wallet address. Verify physical behavior on a real device before claiming device support.
 
-**Correction example.** A field labeled “Earned” includes pending amounts. Rename the verified subtotal only when approved, expose pending separately, and keep the total reconciled. If requested to change only type, leave the calculation untouched and explicitly flag it for review.
-
 ## Sources and limits
 
 - [LLM UI Smells by birep](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) is a public-domain diagnostic reference. An observation invites investigation, not an automatic ban.

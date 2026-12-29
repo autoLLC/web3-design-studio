@@ -60,9 +60,3 @@ The first four fields fill the first 32-bit row. Sequence fills the second. The 
 - Resetting printed absolute offsets to zero on every row without declaring a different numbering convention.
 - Missing reserved bits, overlapping ranges, or a field visually placed on another row.
 - Claiming protocol conformance because the SVG passed a structural checker.
-
-## Examples
-
-- `assets/example-packet-structure.html` — minimal light, illustrative 64-bit frame.
-- `assets/example-packet-structure-dark.html` — identical bit geometry and field data on dark paper.
-- `assets/example-packet-structure-full.html` — full editorial page with interpretation and scope notes.

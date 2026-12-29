@@ -5,11 +5,13 @@ description: "Use PanelUI in React web projects to build charts, trading or anal
 
 # PanelUI for web products
 
+For a new website or full redesign, apply the [required website direction](../web3-design-director/SKILL.md) before using this specialty. For a focused request stay within that request.
+
 Build the smallest control that answers the question. Respect the project’s existing system. Do not switch its stack or add PanelUI just to achieve a color or radius. A request to review, suggest or plan is read-only.
 
 ## Choose the view
 
-Open the [offline price inspector](examples/price-inspector.html) in a browser to try inspection, range selection and stale or missing observations with fictional data. It runs in plain HTML and JavaScript. Use the [React mapping](references/recipes.md) to reproduce its behavior with the bundled component sources.
+Use the [React interaction guide](references/recipes.md) to tie inspection, range selection and reading state to the actual series.
 
 | What the visitor needs | Start here | Avoid |
 |---|---|---|
@@ -32,4 +34,4 @@ For all 93 guides open [the index](references/components.md), then only the chos
 
 Source guides and snapshots courtesy of PanelUI, under the included MIT notice. See [web documentation](https://panelui.dev/docs/web) and [upstream](https://github.com/panel-ui/PanelUI).
 
-For trades, OHLC charts or feed changes, use [the candlestick integration guide](references/chart-integration.md) with its [offline adapter](scripts/series.mjs) and [regression tests](scripts/series.test.mjs).
+For trades, OHLC charts or feed changes, use [the candlestick integration guide](references/chart-integration.md) with its [offline adapter](scripts/series.mjs).

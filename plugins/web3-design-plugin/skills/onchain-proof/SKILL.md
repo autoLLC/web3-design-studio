@@ -1,12 +1,13 @@
 ---
 name: onchain-proof
-description: "Verify on-chain claims, payouts, burns, fees, rewards, locks, balances and receipts. Trace raw public evidence to what the interface can honestly display. Use for audits, protocol status, stale-data handling or demo receipt tests."
+description: "Design accurate labels, receipts, asset histories and settlement displays for Web3 interfaces. Check the evidence behind displayed states when requested."
 ---
 
 # Make a claim inspectable
 
-**Before displaying a total**, validate every identity field including precision, even when the input looks normalized. Require a nonempty canonical transaction and instruction path. Group by network, transaction and path. Collapse exact duplicates only. If the same key carries different facts at the same observation boundary, show the result as unresolved and reconcile against the authoritative source. Never let row order decide which observation wins. Test a missing path and a conflicting duplicate against the rendered interface as well as the parser.
+For a new website or full redesign, apply the [required website direction](../web3-design-director/SKILL.md) before using this specialty. For a focused request stay within that request.
 
+**Before displaying a total**, validate every identity field including precision, even when the input looks normalized. Require a nonempty canonical transaction and instruction path. Group by network, transaction and path. Collapse exact duplicates only. If the same key carries different facts at the same observation boundary, show the result as unresolved and reconcile against the authoritative source. Never let row order decide which observation wins. Test a missing path and a conflicting duplicate against the rendered interface as well as the parser.
 
 Work read-only with authorized public or explicitly supplied data. Do not connect a wallet, sign, move assets, use secrets or ask for recovery material. Keep audit-only work read-only. No trusted provider available means evidence missing. A demo cannot fill the gap.
 
@@ -19,17 +20,6 @@ Work read-only with authorized public or explicitly supplied data. Do not connec
 5. Let a signed-out visitor open a total, see which records qualify and why, inspect the exact receipt and return to the same selection. Include source, units, as-of time and finality. Put estimates and pending actions outside the settled total. Distinguish zero eligible records, unavailable data, partial coverage, stale snapshots and failed execution.
 6. Test a positive case and an intentional failure from record through rendering. Switch mint while the previous response is delayed. Exercise missing sources, duplicate observations, unknown owners, same-ticker collisions, wrong destinations and account changes. Report evidence gaps without upgrading a status.
 
-## Practice offline
+## Protect the claim
 
-For disputed distributions, follow [the worked round](references/round-case.md) and run `python -B scripts/test_round.py` here. For a migrating curve, incorrect pool, address action or reward mode use [the market case](references/market-case.md).
-
-Use [the exercise](references/exercise.md) to test signed-out history and integer totals. From this skill directory run:
-
-```sh
-python -B scripts/receipts.py
-python -B scripts/test_receipts.py
-```
-
-These standard-library Python 3.9+ scripts work only on synthetic normalized input. They cannot authenticate a transaction. Do not ship training rows to a live screen. For implementation details use solana-engineering. For a flow illustration use onchain-diagrams.
-
-Before trusting normalized events, run [the transfer regression](scripts/test_transfer.py) with `python -B scripts/test_transfer.py`. It cross-checks [one synthetic parsed response](fixtures/transfer.json) with a fixed signer, an inner checked transfer at path 0.0, reordered balance rows and an independent native fee. It tests amounts beyond JavaScript's safe integer range. Treat mismatches and malformed input as unresolved. This narrowly scoped exercise assumes one legacy transaction, one fee payer and no token extensions. It cannot establish network provenance, validate signatures, decode arbitrary programs or verify a live payment.
+Verify the market, program, asset and observation time. A curve and its later pool can have different addresses and different data windows. Keep observations separate. Trace displayed amounts back to qualifying transfers and reconcile totals in base units. A configured fee, accrued liability, distribution and amount received are different states. Resolve conflicts before showing a total. Keep an unknown value distinct from zero. The optional [aggregation helper](scripts/receipts.py) accepts a user-supplied normalized test batch and cannot establish provenance.

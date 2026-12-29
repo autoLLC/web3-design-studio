@@ -2,10 +2,12 @@
 name: brand-art-direction
 description: "Create a Web3 identity, symbol, token avatar, favicon, typography system, campaign artwork, social header or brand refresh. Use for a new visual direction or an approved mark edit. Keep naming, protocol claims and launch publication separate."
 ---
+
 # Start with the identifying detail
 
-For symbolic marks, test the strongest literal physical relationship against the strongest abstract construction. Cover the name and view at 16 px. Ask a fresh viewer what object or action they see, and what other symbol it could be mistaken for. Tune the contour and negative space before adding detail. Do not let the explanation do the visual work.
+For a new website or full redesign, apply the [required website direction](../web3-design-director/SKILL.md) before using this specialty. For a focused request stay within that request.
 
+For symbolic marks, test the strongest literal physical relationship against the strongest abstract construction. Cover the name and view at 16 px. Ask a fresh viewer what object or action they see, and what other symbol it could be mistaken for. Tune the contour and negative space before adding detail. Do not let the explanation do the visual work.
 
 Write the thing a stranger should recognize, the smallest place it appears, and the action the identity helps explain. Check supplied assets, usage rights and locked decisions. A reference is evidence for one design choice. It cannot establish affiliation or give permission to copy another token's art.
 
@@ -19,12 +21,8 @@ Deliver the chosen direction, the reason it survived the smallest crop, the requ
 
 ## Check a technical mark
 
-For a simple vector master, run the [optional SVG preflight](scripts/check_mark.py) with Python 3.10+ from this skill directory. Use trusted local candidate files only. Run [the regression tests](scripts/test_mark.py) with `python -B scripts/test_mark.py`.
+For a simple vector master, run the [optional SVG preflight](scripts/check_mark.py) with Python 3.10+ from this skill directory. Use trusted local candidate files only.
 
-```sh
-python -B scripts/check_mark.py one.svg two.svg three.svg four.svg
-```
+## Apply identity to the website
 
-Compare candidate numbers to input order. The script performs a conservative structural check and returns a nonzero status for unsupported markup. It cannot sanitize files, validate all geometry, prove contrast or judge originality. Fix risky markup at source. For exploratory artwork keep the editable original and make a separate simple vector. Compare the approved PNG exports side by side at 16, 32 and 40 px before choosing.
-
-For a new symbol, an avatar that fails at small sizes or a matching illustration and banner, follow [the construction studies](references/construction.md).
+Choose a construction rule that can guide at least two scales, from the smallest mark to the largest crop. Carry the relationship between solid shape and opening, stroke and counter or silhouette and material into the layout. Ensure the gesture affects what the mark represents. Keep type readable without sacrificing the distinctive contour. An isolated logo at the top of a stock layout fails to carry the identity.

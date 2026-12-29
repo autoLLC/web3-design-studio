@@ -17,25 +17,3 @@ Make the avatar identify the subject, the header explain its context and the fir
 | Follow-up | A correction or new inspectable result | Identify what changed since the previous release |
 
 Use an approved date and timezone only. Avoid manufactured scarcity, false partnerships, investment promises, invented reactions or fabricated activity. Check region and placement rules before any proposed paid campaign. Keep address-bearing URLs out of the anchor post. A withheld reply stays outside the ready-to-copy text.
-
-## Worked example. Offline batch viewer
-
-**Main post**
-
-Open the total. See exactly which rows count. Try the offline demo.
-
-**Media**
-
-The same paper fold opens to a list. A duplicate remains visible but excluded. Keep the demo label alongside the total throughout.
-
-**Alt text**
-
-A demo receipt opens to reveal two eligible entries and a duplicate marked excluded.
-
-**Fallback**
-
-The offline example shows how a repeated row can change the count. Open the batch to see the exclusion rule.
-
-**Internal review**
-
-The example shows a simulated interaction only. No public token, real value, network, release date or address reply is asserted. Test a changed input, an empty batch and a source failure before promising the behavior. An actual project needs its own name, source, qualifying labels and approved destination.

@@ -19,20 +19,6 @@ Rank the three strongest behaviors by what they demonstrate, whether the camera 
 
 For a new motion system, try an entrance of 300–600 ms with a strong ease out such as cubic-bezier(0.16,1,0.3,1). Start adjacent accents 40–80 ms apart if order matters. Test at native cadence. A single translation often beats animating each word. Keep the viewer tracking one main change and at most one supporting cue. Continuous scroll can stay linear. A camera approaching a static target needs a controlled stop. Cut blur before exact characters matter. Preserve reduced-motion equivalents in an interactive playback surface.
 
-## Work one capture into a matched pair
-
-Consider a fictional archive tool with an original folded corner that opens a record’s prior version. A teaser and reveal each have a complete arc. The viewer may encounter either one first.
-
-| Seconds | Teaser, 32 seconds | Reveal, 34 seconds |
-|---|---|---|
-| 0–3 | Two dates occupy one folded corner. One remains hidden | Two versions are already visible. Show the changed line in both |
-| 3–9 | A finger approaches the fold. Show the document's title and demo state | Establish why the label changed. Follow the same document into history |
-| 9–18 | Light catches a second page beneath. A partial date repeats the original clue | Select the older entry and hold through loading. Preserve its version key |
-| 18–26 | Ask which date belongs to this version. The fold settles | Compare the dates with the underlying record and let the viewer see the match |
-| Remaining | Hold the mark and question. Omit unapproved timing | Return from history with selection preserved. Hold one verified next action for at least 2.5 seconds |
-
-Use the fold, document, type scale and camera anchor in both. Give the teaser a delayed answer and the reveal an early result. An editor should be able to remove the first film without making the second confusing. Compare the payoff beside the teaser’s question. If the teaser suggests an economic claim while the reveal shows only version history, rewrite the question.
-
 ## Divide work without divergent edits
 
 Keep a shared record of canvas dimensions, visible bounds, typography, mark geometry, easing, image scale, proof labels, rights, source revision and output settings. One owner changes that record. Another can capture clean screens and index coordinates while an editor prototypes the hardest move. With only one agent, complete those passes in that order. Review a short test export before committing to expensive rendering. Build independent timelines and cue sheets after the common test. A change to a shared label or crop invalidates both tests.

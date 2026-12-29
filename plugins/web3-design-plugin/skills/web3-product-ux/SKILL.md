@@ -1,12 +1,13 @@
 ---
 name: web3-product-ux
-description: "Design or critique a wallet, swap, trading terminal, token site, rewards, DeFi, NFT, game or agent experience. Use for first action, transaction review, data hierarchy, permissions, status and recovery across mobile and desktop."
+description: "Design or critique a Web3 product interface, wallet, swap, trading terminal, permission flow or mint interaction. For a launch website start with the Web3 design director."
 ---
 
 # Start with the user's decision
 
-For an evidence screen, test missing instruction identity, changed precision and conflicting duplicates in the UI. A disagreement about the same event blocks a settled total. For a chart, align every interactive point with its actual time and price. Scrubbing, a selected row and a keyboard step must set the same cursor. Name the selected time, delta basis and quote unit in text. Verify stale and return-to-latest behavior with input in flight.
+For a new website or full redesign, apply the [required website direction](../web3-design-director/SKILL.md) before using this specialty. For a focused request stay within that request.
 
+For an evidence screen, test missing instruction identity, changed precision and conflicting duplicates in the UI. A disagreement about the same event blocks a settled total. For a chart, align every interactive point with its actual time and price. Scrubbing, a selected row and a keyboard step must set the same cursor. Name the selected time, delta basis and quote unit in text. Verify stale and return-to-latest behavior with input in flight.
 
 Keep analysis read-only unless asked to implement. Use simulated wallet adapters and visibly labeled fictional data for testing. Never request a secret, connect a personal wallet, sign, broadcast or move money in a design exercise.
 
@@ -19,6 +20,6 @@ Keep analysis read-only unless asked to implement. Use simulated wallet adapters
 
 **Deliver a decision the user can inspect.** For design advice give the proposed screen order, main action, risky edge and next check. For a build provide working states, a narrow and wide capture, and proof of recovery. For an audit record the reproduction and consequence. Flag emulated-only checks.
 
-For an offline regression exercise run `node --test scripts/wallet.test.mjs` with Node 18+ from the skill directory. The [state model](scripts/wallet.mjs) is an example for a single pending intent. It has no wallet, provider, persistence or authorization powers.
+The [state model](scripts/wallet.mjs) tracks a single pending intent. It cannot sign, authorize, persist or resolve provider state.
 
 For keyboard obstruction, safe areas or wallet browsers, use [the phone layout guide](references/phone-and-shell.md). For changed quotes, interrupted signatures, approvals or conflicting receipts, rehearse [the wallet scenarios](references/wallet-scenarios.md).

@@ -17,7 +17,7 @@ Keep the shipped SVG static: place each paper rectangle behind its own labels, u
 
 ### Machine-readable contract
 
-Put `data-diagram-type="event-modeling"` on the accessible SVG. Each stage is a group with `data-event-stage="STAGE-ID"`, a unique ID, `data-stage-order` starting at `1`, and `data-diagram-role="timeframe"`. Each role node has `data-event-kind="command|event|read-model"`, a unique `data-event-id` printed in the node, and a matching `data-diagram-role`. Each link has `data-diagram-role="event-link"`, `data-event-rel="emits|projects"`, `data-from`, and `data-to` pointing to IDs in that stage. `upstream-only verify-event-modeling` checks this structural contract for the shipped examples; it does not establish that an illustrated business event happened.
+Put `data-diagram-type="event-modeling"` on the accessible SVG. Each stage is a group with `data-event-stage="STAGE-ID"`, a unique ID, `data-stage-order` starting at `1`, and `data-diagram-role="timeframe"`. Each role node has `data-event-kind="command|event|read-model"`, a unique `data-event-id` printed in the node, and a matching `data-diagram-role`. Each link has `data-diagram-role="event-link"`, `data-event-rel="emits|projects"`, `data-from`, and `data-to` pointing to IDs in that stage. `upstream-only verify-event-modeling` checks this structural contract for the upstream reference; it does not establish that an illustrated business event happened.
 
 ## Complexity budget
 
@@ -30,9 +30,3 @@ Put `data-diagram-type="event-modeling"` on the accessible SVG. Each stage is a 
 - A left-to-right stage layout presented as measured duration.
 - A read model shown as proof of persistence, delivery guarantee, or test coverage.
 - A generic producer-broker-consumer flow renamed as event modeling with no commands or projections.
-
-## Examples
-
-- `assets/example-event-modeling.html` — minimal light, illustrative three-stage scenario.
-- `assets/example-event-modeling-dark.html` — the same scenario on the dark skin.
-- `assets/example-event-modeling-full.html` — full editorial page with reading notes.

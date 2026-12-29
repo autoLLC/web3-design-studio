@@ -21,7 +21,3 @@ Use zoomable layouts, at least 16px text for phone form fields where appropriate
 Use a repeatable cold and warm run on the same device, network and build. Measure the first useful frame and a real interaction alongside bundle cost, slow requests, layout shifts and long tasks. When field data exists, inspect the 75th percentile by device class. Good [Core Web Vitals](https://web.dev/articles/vitals) targets are LCP ≤2.5 s, INP ≤200 ms and CLS ≤0.1. Report local lab observations separately.
 
 Review the actual title, description, favicon, app icon, canonical link, robots behavior, useful 404, share metadata and image at feed size. Confirm the chosen network and destination in any share link. Keep unapproved domains absent and avoid uploading private pages to third-party validators. Verify that obsolete links, demo assets, debug controls and private data are absent from the shipped artifact.
-
-## Example finding
-
-**Hold.** At 375×667 with the software keyboard open, tapping Retry twice created two local pending intents. The control re-enabled on timeout before status lookup. Keep the original request key pending and reconcile uncertain outcomes server-side. Retest simultaneous clicks, delayed acknowledgement and refresh against disposable storage. A single confirmation animation cannot establish one write.

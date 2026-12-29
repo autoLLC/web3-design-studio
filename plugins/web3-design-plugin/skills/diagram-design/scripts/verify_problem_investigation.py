@@ -12,8 +12,8 @@ from dataclasses import dataclass, field
 from html.parser import HTMLParser
 from pathlib import Path
 
-SKILL_ROOT = Path(__file__).resolve().parent.parent
-EXAMPLE = SKILL_ROOT / "assets/example-problem-investigation.html"
+
+
 QUESTION_ID = re.compile(r"SP[1-9][0-9]*")
 TRANSLATE = re.compile(
     r"^\s*translate\(\s*([-+]?[\d.]+)(?:[\s,]+([-+]?[\d.]+))?\s*\)\s*$"
@@ -539,7 +539,7 @@ def _has_cycle(nodes: set[str], dependencies: list[Dependency]) -> bool:
     return any(visit(node) for node in nodes)
 
 
-def verify(source: str, *, source_name: str = "example") -> list[str]:
+def verify(source: str, *, source_name: str = "input") -> list[str]:
     """Return every violated problem-investigation topology rule."""
     errors: list[str] = []
     if not source.strip():
@@ -771,8 +771,6 @@ def verify(source: str, *, source_name: str = "example") -> list[str]:
 
 def _paths(args: argparse.Namespace) -> list[Path]:
     paths = [Path(value) for value in args.files]
-    if args.all:
-        paths.append(EXAMPLE)
     return paths
 
 
@@ -782,11 +780,11 @@ def main(argv: list[str] | None = None) -> int:
         description="Verify problem-investigation decomposition topology."
     )
     parser.add_argument("files", nargs="*", help="HTML files to verify")
-    parser.add_argument("--all", action="store_true", help="verify the shipped example")
+
     args = parser.parse_args(argv)
     paths = _paths(args)
     if not paths:
-        parser.error("provide at least one HTML file or --all")
+        parser.error("provide at least one HTML file")
 
     failed = False
     for path in paths:

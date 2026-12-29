@@ -4,8 +4,6 @@
 
 Record the approved name and spelling, category, shape of the destination mask, competing marks in the same context, the smallest target, a feature to retain, and one potential confusion. If market references are unavailable, flag the resemblance check as open. A visual check does not constitute trademark clearance.
 
-**Example brief.** A fictional tool lets someone inspect both halves of a split payment. Its clue is a single input with two traceable destinations. The split need not be equal. Avoid encoding an invented ratio in the logo.
-
 | Construction | Silhouette experiment | Reason to eliminate |
 | --- | --- | --- |
 | Cut plane | One mass with a wedge opening from the lower edge | Gap closes at 16 px |

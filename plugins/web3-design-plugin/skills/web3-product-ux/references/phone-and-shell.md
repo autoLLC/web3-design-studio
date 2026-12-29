@@ -6,7 +6,7 @@ Use for a phone regression, a wallet browser, an embedded panel or translation o
 
 A normal information page should normally keep document scrolling. A self-contained review panel can use a header, a scrollable middle and an action footer. The footer must occupy layout space. Do not put the only action over the last warning. On short screens or enlarged text, switch to a single scrolling document if the fixed parts would leave too little review space.
 
-Example CSS for a full-screen standalone review with a short title and one short action. Use the host's height if mounted in a constrained frame. Keep the header and footer inside the same outer box. Use an ordinary flow as the initial fallback.
+Use these CSS constraints for a full-screen standalone review with a short title and one short action. Use the host's height if mounted in a constrained frame. Keep the header and footer inside the same outer box. Use an ordinary flow as the initial fallback.
 
 ~~~css
 .review {

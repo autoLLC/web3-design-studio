@@ -393,13 +393,7 @@ Before emitting SVG, verify **every** item:
 
 ## 9. Examples
 
-- `assets/example-it-state.html` — minimal light (NatStat canonical: 3 zones, 9 components, 8 connectors, 0 footer bars, SQL Server tinted olive). Gallery default.
-- `assets/example-it-state-dark.html` — same, dark skin.
-- `assets/example-it-state-full.html` — same, editorial-card frame with summary cards.
-
 ---
-
-## 10. Worked YAML — full inputs for `example-it-state.html`
 
 The complete inputs that map to the shipped canonical example. Every coordinate in that SVG is derivable from §2 applied to these inputs.
 

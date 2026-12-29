@@ -1,12 +1,8 @@
 # Data-first recipes
 
-## Try the price inspector
+## Bind chart controls
 
-Open [the example](../examples/price-inspector.html) locally. The 30-minute view contains 31 synthetic samples including both endpoints. Tap halfway to select 12:15 UTC at $24.29. Arrow left selects $24.70. Escape restores $25.92. Switch to 10 minutes for 11 observations. Stale simulates an eight-minute delay against a two-minute freshness limit and retains the sample times. Unavailable removes all readings. Snapshot restores the series.
-
-The browser file is a vanilla behavior reference. To adapt it for a React project, preserve the [MIT notice](../LICENSE) for copied PanelUI code and follow [setup](setup.md).
-
-1. Replace the fixture with validated samples identified by market and timestamp. For this fixed history use the [line chart guide](components/line-chart.md). For an incoming feed use the [LiveLineChart source](../assets/components/panelui/live-line-chart/index.tsx) with its two sibling modules. Supply epoch milliseconds in `time`, a bounded display number in `value` and seconds in `window`. Provide a pause control. Keep original unit strings by sample ID.
+1. Use validated samples identified by market and timestamp. For this fixed history use the [line chart guide](components/line-chart.md). For an incoming feed use the [LiveLineChart source](../assets/components/panelui/live-line-chart/index.tsx) with its two sibling modules. Supply epoch milliseconds in `time`, a bounded display number in `value` and seconds in `window`. Provide a pause control. Keep original unit strings by sample ID.
 2. Connect `onActivePointChange` to the selection, using the latest accepted point on `null`. Render the exact amount in [Kpi.Value](../assets/components/panelui/kpi.tsx). Calculate the percentage against the first accepted sample only when its value is positive. Read the selected timestamp alongside the amount.
 3. Pass the low, high and selected value as `min`, `max` and `value` to [RangeMeter](../assets/components/panelui/range-meter.tsx). Omit `onValueChange` for a read-only meter. Show a single price for a flat range. Keep the full table available to verify the visual selection.
 4. Derive freshness independently from the cursor. Use the timestamp of the newest accepted observation and the actual feed cadence. Show missing observations explicitly and suppress unavailable values. Test the keyboard, touch and stale transitions above against the real integration.

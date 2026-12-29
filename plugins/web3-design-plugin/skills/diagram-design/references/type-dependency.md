@@ -45,13 +45,13 @@ Over budget: collapse a leaf cluster into one aggregate node labelled with its c
 
 ### Arc diagram
 
-**Best for:** pairwise imports among a handful of packages when the *skip* is the story — nodes on one baseline, each edge a rising semicircle whose height is how many seats it jumps. Use it when a ranked dependency graph would bury a skip-layer import inside the hairball: the shipped example lines seven packages left to right, and Checkout still importing Auth is the tallest arc.
+**Best for:** pairwise imports among a handful of packages when the *skip* is the story — nodes on one baseline, each edge a rising semicircle whose height is how many seats it jumps. Use it when a ranked dependency graph would bury a skip-layer import inside the hairball: the upstream reference lines seven packages left to right, and Checkout still importing Auth is the tallest arc.
 
 Not for: a node with many parents that need rank rows (that is the parent dependency graph); a tree (every node has one parent — use Tree); a cycle that has to be routed around the stack (the parent marks that with one dashed back-edge). An arc diagram has no ranks and no back-edge grammar.
 
 #### Layout conventions
 
-- **One rail, left to right.** Nodes are `r=6` dots on a shared baseline at `y=400` inside `0 0 1000 500`, equally spaced (the shipped example uses a 140px pitch from `x=80`). Labels sit under the dots, `text-anchor="middle"`.
+- **One rail, left to right.** Nodes are `r=6` dots on a shared baseline at `y=400` inside `0 0 1000 500`, equally spaced (the upstream reference uses a 140px pitch from `x=80`). Labels sit under the dots, `text-anchor="middle"`.
 - **Node count: 4–9.** Below 4 there is no rail to skip along; above 9 split an overview from a cluster.
 - **Rising semicircles only.** Each import is `M x1,y A r,r 0 0 1 x2,y` with `fill="none"`. Sweep 1 rises in SVG coordinates; sweep 0 would draw the import under the seats. `r` is half the endpoint distance, so height equals span × pitch / 2 — a neighbour cannot wear a skip's arc.
 - **Span is the seat count.** `data-span` is `|i−j|` on the rail. A five-seat skip is five times a neighbour, not a decorative taller curve.
@@ -60,7 +60,7 @@ Not for: a node with many parents that need rank rows (that is the parent depend
 
 #### Colour
 
-- **One accent arc, and one muted treatment for everyone else.** The shipped example accents Checkout → Auth — the skip that will hurt a split — not the package with the most edges.
+- **One accent arc, and one muted treatment for everyone else.** the upstream reference accents Checkout → Auth — the skip that will hurt a split — not the package with the most edges.
 - **Stroke, not fill.** An arc is a line. Filling it turns a skip into a wedge.
 - **The nodes stay ink.** Accent lives on the skip, matching the parent's rule that the cycle is the accent and the nodes it touches are not.
 
@@ -108,13 +108,3 @@ What each binding buys, and what it costs to omit:
 - Uneven spacing so that height no longer equals span.
 - A hue per edge instead of one muted treatment plus a single accent.
 - Positioning a mark, a bound label or an ancestor group from CSS.
-
-## Examples
-
-- `assets/example-dependency.html` — minimal light
-- `assets/example-dependency-dark.html` — minimal dark
-- `assets/example-dependency-full.html` — full editorial
-- `assets/example-arc-diagram.html` — arc diagram, minimal light
-- `assets/example-arc-diagram-dark.html` — arc diagram, minimal dark
-- `assets/example-arc-diagram-full.html` — arc diagram, full editorial
-- `assets/example-problem-investigation.html` - problem-investigation decomposition, illustrative support operations

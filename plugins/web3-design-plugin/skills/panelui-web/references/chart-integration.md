@@ -4,13 +4,7 @@
 
 ## Build the boundary outside React
 
-Read the [offline adapter](../scripts/series.mjs) and [its tests](../scripts/series.test.mjs). Run with Node 18 or later from the skill directory.
-
-~~~sh
-node --test scripts/series.test.mjs
-~~~
-
-The example takes a snapshot of closed periods. It has no network dependency or knowledge of chain finality. Upstream must verify eligibility, coverage and feed identity. One key identifies the network, base asset, quote asset, pool, unit scales and source policy. Keep time range, period and request generation in the query identity as well. A symbol alone is ambiguous.
+The [time-series adapter](../scripts/series.mjs) takes a snapshot of closed periods. It has no network dependency or knowledge of chain finality. Upstream must verify eligibility, coverage and feed identity. One key identifies the network, base asset, quote asset, pool, unit scales and source policy. Keep time range, period and request generation in the query identity as well. A symbol alone is ambiguous.
 
 - Supply start, end, period, asOf, now and maxAge in integer milliseconds on a consistent clock. Use UTC epoch-aligned periods, inclusive start and exclusive end. Here asOf means coverage through a particular time. A recently received response can contain an old snapshot. Keep last trade time separately if useful.
 - Each trade includes key, stable unique id, time, order within the timestamp, price in integer quote ticks and size in integer base units. Both numeric quantities arrive as nonnegative decimal strings. Use a source with deterministic ordering. If ordering is unavailable, disclose that opening and closing values cannot be established.

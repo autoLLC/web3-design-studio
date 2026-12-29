@@ -15,8 +15,6 @@ A configuration describes what should happen. Record its active slot or time ran
 
 ## A conservation check
 
-Fictional example in base units. Opening funds 20 plus 100 received gives 120. Debit 90 for recipients, spend 5 on operations in that same asset and carry 25. Recipient credits total 88 after 2 withheld from the 90. The disjoint pieces are 88 + 2 + 5 + 25. Counting 90 and 88 together double-counts a transfer. Network fees paid in another asset belong to a different ledger. Declare the rule for rounding and residual dust.
-
 Freeze eligibility, rule version, denominator and time boundary per distribution. Store each disbursement once. Track partial settlements and rejected or unclaimed rows. A new configuration cannot rewrite the history of an older round. For charity or sponsorship, independently establish beneficiary identity and avoid implying endorsement.
 
 ## Pump and market checks
